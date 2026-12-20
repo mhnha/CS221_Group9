@@ -1,0 +1,15 @@
+# Datasets
+datasets/raw/
+datasets/processed/
+datasets/
+
+# Models
+models/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Hugging Face
+.cache/

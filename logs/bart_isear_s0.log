@@ -1,0 +1,43 @@
+2026-12-17 17:22:24,923 INFO     [run_self_training_experiment.py:100] {'experiment_name': 'repro', 'dataset_name': 'isear', 'base_model': 'facebook/bart-large-mnli', 'num_iterations': 2, 'dataset_subset_size': 10000, 'sample_ratio': 0.01, 'negative_sampling_strategy': 'take_random', 'learning_rate': 2e-05, 'train_batch_size': 16, 'infer_batch_size': 16, 'max_length': 256, 'seed': 1, 'delete_models': False}
+2026-12-17 17:22:25,021 INFO     [run_self_training_experiment.py:127] sample size per class is 60, set by a sample ratio of 0.01
+2026-12-17 17:22:25,021 INFO     [run_self_training_experiment.py:131] Evaluating base zero-shot model 'facebook/bart-large-mnli' performance on test set
+Traceback (most recent call last):
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/transformers/configuration_utils.py", line 601, in _get_config_dict
+    resolved_config_file = cached_path(
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/transformers/utils/hub.py", line 284, in cached_path
+    output_path = get_from_cache(
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/transformers/utils/hub.py", line 594, in get_from_cache
+    http_get(url_to_download, temp_file, proxies=proxies, resume_size=resume_size, headers=headers)
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/transformers/utils/hub.py", line 432, in http_get
+    r = requests.get(url, stream=True, proxies=proxies, headers=headers)
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/requests/api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/requests/sessions.py", line 575, in request
+    prep = self.prepare_request(req)
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/requests/sessions.py", line 484, in prepare_request
+    p.prepare(
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/requests/models.py", line 367, in prepare
+    self.prepare_url(url, params)
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/requests/models.py", line 438, in prepare_url
+    raise MissingSchema(
+requests.exceptions.MissingSchema: Invalid URL '/api/resolve-cache/models/facebook/bart-large-mnli/d7645e127eaf1aefc7862fd59a17a5aa8558b8ce/config.json?%2Ffacebook%2Fbart-large-mnli%2Fresolve%2Fmain%2Fconfig.json=&etag=%22dfc96c728b40cc131e46b1c424c8e072d52b6d74%22': No scheme supplied. Perhaps you meant https:///api/resolve-cache/models/facebook/bart-large-mnli/d7645e127eaf1aefc7862fd59a17a5aa8558b8ce/config.json?%2Ffacebook%2Fbart-large-mnli%2Fresolve%2Fmain%2Fconfig.json=&etag=%22dfc96c728b40cc131e46b1c424c8e072d52b6d74%22?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/run_self_training_experiment.py", line 132, in <module>
+    test_preds = get_zero_shot_predictions(model_name, test_texts, class_names,
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/entailment_models.py", line 27, in get_zero_shot_predictions
+    tokenizer = AutoTokenizer.from_pretrained(model_name, use_fast=True, model_max_length=max_length)
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/transformers/models/auto/tokenization_auto.py", line 535, in from_pretrained
+    config = AutoConfig.from_pretrained(
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/transformers/models/auto/configuration_auto.py", line 705, in from_pretrained
+    config_dict, _ = PretrainedConfig.get_config_dict(pretrained_model_name_or_path, **kwargs)
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/transformers/configuration_utils.py", line 553, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+  File "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/transformers/configuration_utils.py", line 634, in _get_config_dict
+    raise EnvironmentError(
+OSError: We couldn't connect to 'https://huggingface.co' to load this model, couldn't find it in the cached files and it looks like facebook/bart-large-mnli is not the path to a directory containing a config.json file.
+Checkout your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.

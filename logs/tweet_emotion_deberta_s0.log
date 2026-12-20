@@ -1,0 +1,563 @@
+2026-12-19 09:52:58,222 INFO     [run_self_training_experiment.py:100] {'experiment_name': 'new_data', 'dataset_name': 'tweet_emotion', 'base_model': 'models/deberta-large-mnli-zero-cls', 'num_iterations': 2, 'dataset_subset_size': 10000, 'sample_ratio': 0.01, 'negative_sampling_strategy': 'take_random', 'learning_rate': 2e-05, 'train_batch_size': 16, 'infer_batch_size': 16, 'max_length': 256, 'seed': 0, 'delete_models': False}
+2026-12-19 09:52:58,290 INFO     [run_self_training_experiment.py:127] sample size per class is 32, set by a sample ratio of 0.01
+2026-12-19 09:52:58,290 INFO     [run_self_training_experiment.py:131] Evaluating base zero-shot model 'models/deberta-large-mnli-zero-cls' performance on test set
+Some weights of the model checkpoint at models/deberta-large-mnli-zero-cls were not used when initializing DebertaForSequenceClassification: ['config']
+- This IS expected if you are initializing DebertaForSequenceClassification from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing DebertaForSequenceClassification from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+zero-shot inference:   0%|          | 0/1421 [00:00<?, ?it/s]zero-shot inference:   0%|          | 1/1421 [00:01<29:51,  1.26s/it]zero-shot inference:   1%|▏         | 21/1421 [00:01<01:07, 20.64it/s]zero-shot inference:   3%|▎         | 41/1421 [00:01<00:32, 42.68it/s]zero-shot inference:   4%|▍         | 61/1421 [00:01<00:21, 64.12it/s]zero-shot inference:   5%|▌         | 77/1421 [00:01<00:16, 80.49it/s]zero-shot inference:   7%|▋         | 97/1421 [00:01<00:12, 102.11it/s]zero-shot inference:   8%|▊         | 117/1421 [00:01<00:10, 120.83it/s]zero-shot inference:  10%|▉         | 137/1421 [00:02<00:09, 135.97it/s]zero-shot inference:  11%|█         | 157/1421 [00:02<00:08, 149.47it/s]zero-shot inference:  12%|█▏        | 177/1421 [00:02<00:07, 156.54it/s]zero-shot inference:  14%|█▍        | 197/1421 [00:02<00:07, 164.42it/s]zero-shot inference:  15%|█▌        | 217/1421 [00:02<00:07, 167.72it/s]zero-shot inference:  17%|█▋        | 237/1421 [00:02<00:06, 171.80it/s]zero-shot inference:  18%|█▊        | 261/1421 [00:02<00:06, 182.55it/s]zero-shot inference:  20%|██        | 285/1421 [00:02<00:05, 190.56it/s]zero-shot inference:  22%|██▏       | 309/1421 [00:02<00:05, 196.19it/s]zero-shot inference:  23%|██▎       | 333/1421 [00:03<00:05, 199.75it/s]zero-shot inference:  25%|██▍       | 354/1421 [00:03<00:05, 196.31it/s]zero-shot inference:  26%|██▋       | 374/1421 [00:03<00:05, 193.69it/s]zero-shot inference:  28%|██▊       | 394/1421 [00:03<00:05, 187.79it/s]zero-shot inference:  29%|██▉       | 413/1421 [00:03<00:05, 177.07it/s]zero-shot inference:  30%|███       | 433/1421 [00:03<00:05, 177.78it/s]zero-shot inference:  32%|███▏      | 453/1421 [00:03<00:05, 176.36it/s]zero-shot inference:  33%|███▎      | 473/1421 [00:03<00:05, 173.60it/s]zero-shot inference:  35%|███▍      | 493/1421 [00:03<00:05, 172.30it/s]zero-shot inference:  36%|███▌      | 513/1421 [00:04<00:05, 173.42it/s]zero-shot inference:  37%|███▋      | 531/1421 [00:04<00:05, 174.82it/s]zero-shot inference:  39%|███▊      | 549/1421 [00:04<00:05, 168.78it/s]zero-shot inference:  40%|████      | 569/1421 [00:04<00:04, 174.55it/s]zero-shot inference:  41%|████▏     | 589/1421 [00:04<00:04, 172.74it/s]zero-shot inference:  43%|████▎     | 609/1421 [00:04<00:04, 173.31it/s]zero-shot inference:  44%|████▍     | 629/1421 [00:04<00:04, 174.30it/s]zero-shot inference:  46%|████▌     | 649/1421 [00:04<00:04, 171.31it/s]zero-shot inference:  47%|████▋     | 667/1421 [00:04<00:04, 172.93it/s]zero-shot inference:  48%|████▊     | 685/1421 [00:05<00:04, 161.72it/s]zero-shot inference:  50%|████▉     | 705/1421 [00:05<00:04, 165.06it/s]zero-shot inference:  51%|█████     | 725/1421 [00:05<00:04, 169.30it/s]zero-shot inference:  52%|█████▏    | 745/1421 [00:05<00:03, 170.91it/s]zero-shot inference:  54%|█████▍    | 765/1421 [00:05<00:03, 175.91it/s]zero-shot inference:  55%|█████▌    | 785/1421 [00:05<00:03, 177.28it/s]zero-shot inference:  57%|█████▋    | 805/1421 [00:05<00:03, 176.64it/s]zero-shot inference:  58%|█████▊    | 825/1421 [00:05<00:03, 174.09it/s]zero-shot inference:  59%|█████▉    | 845/1421 [00:06<00:03, 175.77it/s]zero-shot inference:  61%|██████    | 865/1421 [00:06<00:03, 174.44it/s]zero-shot inference:  62%|██████▏   | 885/1421 [00:06<00:03, 171.00it/s]zero-shot inference:  64%|██████▎   | 905/1421 [00:06<00:03, 171.01it/s]zero-shot inference:  65%|██████▌   | 925/1421 [00:06<00:02, 169.02it/s]zero-shot inference:  67%|██████▋   | 945/1421 [00:06<00:02, 171.39it/s]zero-shot inference:  68%|██████▊   | 965/1421 [00:06<00:02, 170.78it/s]zero-shot inference:  69%|██████▉   | 985/1421 [00:06<00:02, 173.94it/s]zero-shot inference:  71%|███████   | 1005/1421 [00:06<00:02, 171.19it/s]zero-shot inference:  72%|███████▏  | 1025/1421 [00:07<00:02, 168.25it/s]zero-shot inference:  74%|███████▎  | 1045/1421 [00:07<00:02, 175.59it/s]zero-shot inference:  75%|███████▍  | 1065/1421 [00:07<00:02, 176.50it/s]zero-shot inference:  76%|███████▋  | 1085/1421 [00:07<00:01, 178.69it/s]zero-shot inference:  78%|███████▊  | 1103/1421 [00:07<00:01, 178.83it/s]zero-shot inference:  79%|███████▉  | 1121/1421 [00:07<00:01, 170.59it/s]zero-shot inference:  80%|████████  | 1141/1421 [00:07<00:01, 171.53it/s]zero-shot inference:  82%|████████▏ | 1161/1421 [00:07<00:01, 173.08it/s]zero-shot inference:  83%|████████▎ | 1181/1421 [00:07<00:01, 173.70it/s]zero-shot inference:  85%|████████▍ | 1201/1421 [00:08<00:01, 173.68it/s]zero-shot inference:  86%|████████▌ | 1221/1421 [00:08<00:01, 171.75it/s]zero-shot inference:  87%|████████▋ | 1241/1421 [00:08<00:01, 171.46it/s]zero-shot inference:  89%|████████▊ | 1261/1421 [00:08<00:00, 169.88it/s]zero-shot inference:  90%|█████████ | 1281/1421 [00:08<00:00, 169.43it/s]zero-shot inference:  92%|█████████▏| 1301/1421 [00:08<00:00, 169.82it/s]zero-shot inference:  93%|█████████▎| 1321/1421 [00:08<00:00, 170.55it/s]zero-shot inference:  94%|█████████▍| 1339/1421 [00:08<00:00, 172.40it/s]zero-shot inference:  95%|█████████▌| 1357/1421 [00:09<00:00, 165.58it/s]zero-shot inference:  97%|█████████▋| 1377/1421 [00:09<00:00, 168.18it/s]zero-shot inference:  98%|█████████▊| 1397/1421 [00:09<00:00, 169.31it/s]zero-shot inference: 100%|█████████▉| 1414/1421 [00:09<00:00, 168.56it/s]zero-shot inference: 100%|██████████| 1421/1421 [00:09<00:00, 150.72it/s]
+2026-12-19 09:53:17,296 INFO     [evaluate.py:64] {'iteration': 0, 'setting_name': 'new_data_tweet_emotion_models/deberta-large-mnli-zero-cls_2_10000_0.01_take_random_2e-05_16_256_base', 'experiment_name': 'new_data', 'dataset_name': 'tweet_emotion', 'base_model': 'models/deberta-large-mnli-zero-cls', 'num_iterations': 2, 'dataset_subset_size': 10000, 'sample_ratio': 0.01, 'negative_sampling_strategy': 'take_random', 'learning_rate': 2e-05, 'train_batch_size': 16, 'infer_batch_size': 16, 'max_length': 256, 'seed': 0, 'delete_models': False, 'accuracy': 0.6678395496129487, 'evaluation_size': 1421, "'anger' precision": 0.7718253968253969, "'anger' recall": 0.6971326164874552, "'anger' f1": 0.7325800376647835, "'joy' precision": 0.9264705882352942, "'joy' recall": 0.5279329608938548, "'joy' f1": 0.6725978647686833, "'optimism' precision": 0.27751196172248804, "'optimism' recall": 0.4715447154471545, "'optimism' f1": 0.3493975903614458, "'sadness' precision": 0.621031746031746, "'sadness' recall": 0.819371727748691, "'sadness' f1": 0.7065462753950339, 'macro avg precision': 0.6492099232037313, 'macro avg recall': 0.6289955051442888, 'macro avg f1': 0.6152804420474866, 'weighted avg precision': 0.7274617454558758, 'weighted avg recall': 0.6678395496129487, 'weighted avg f1': 0.6773020952987322}
+2026-12-19 09:53:17,374 INFO     [run_self_training_experiment.py:142] Inferring with zero-shot model 'models/deberta-large-mnli-zero-cls' on 3257 unlabeled elements)
+Some weights of the model checkpoint at models/deberta-large-mnli-zero-cls were not used when initializing DebertaForSequenceClassification: ['config']
+- This IS expected if you are initializing DebertaForSequenceClassification from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing DebertaForSequenceClassification from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+zero-shot inference:   0%|          | 0/3257 [00:00<?, ?it/s]zero-shot inference:   1%|          | 17/3257 [00:00<00:20, 154.86it/s]zero-shot inference:   1%|          | 37/3257 [00:00<00:17, 180.21it/s]zero-shot inference:   2%|▏         | 57/3257 [00:00<00:17, 179.91it/s]zero-shot inference:   2%|▏         | 77/3257 [00:00<00:17, 178.65it/s]zero-shot inference:   3%|▎         | 97/3257 [00:00<00:17, 180.40it/s]zero-shot inference:   4%|▎         | 117/3257 [00:00<00:17, 177.94it/s]zero-shot inference:   4%|▍         | 137/3257 [00:00<00:17, 174.82it/s]zero-shot inference:   5%|▍         | 155/3257 [00:00<00:17, 176.19it/s]zero-shot inference:   5%|▌         | 173/3257 [00:00<00:17, 172.36it/s]zero-shot inference:   6%|▌         | 193/3257 [00:01<00:17, 177.02it/s]zero-shot inference:   7%|▋         | 213/3257 [00:01<00:16, 180.44it/s]zero-shot inference:   7%|▋         | 233/3257 [00:01<00:16, 178.89it/s]zero-shot inference:   8%|▊         | 253/3257 [00:01<00:16, 179.00it/s]zero-shot inference:   8%|▊         | 273/3257 [00:01<00:16, 183.92it/s]zero-shot inference:   9%|▉         | 293/3257 [00:01<00:16, 182.29it/s]zero-shot inference:  10%|▉         | 313/3257 [00:01<00:16, 183.66it/s]zero-shot inference:  10%|█         | 333/3257 [00:01<00:15, 184.94it/s]zero-shot inference:  11%|█         | 353/3257 [00:01<00:15, 185.97it/s]zero-shot inference:  11%|█▏        | 373/3257 [00:02<00:15, 187.02it/s]zero-shot inference:  12%|█▏        | 393/3257 [00:02<00:15, 182.32it/s]zero-shot inference:  13%|█▎        | 413/3257 [00:02<00:15, 181.33it/s]zero-shot inference:  13%|█▎        | 433/3257 [00:02<00:15, 181.10it/s]zero-shot inference:  14%|█▍        | 453/3257 [00:02<00:15, 181.82it/s]zero-shot inference:  15%|█▍        | 473/3257 [00:02<00:15, 184.60it/s]zero-shot inference:  15%|█▌        | 493/3257 [00:02<00:15, 181.85it/s]zero-shot inference:  16%|█▌        | 513/3257 [00:02<00:15, 180.65it/s]zero-shot inference:  16%|█▋        | 533/3257 [00:02<00:15, 178.54it/s]zero-shot inference:  17%|█▋        | 553/3257 [00:03<00:15, 179.46it/s]zero-shot inference:  18%|█▊        | 573/3257 [00:03<00:15, 176.62it/s]zero-shot inference:  18%|█▊        | 593/3257 [00:03<00:14, 178.03it/s]zero-shot inference:  19%|█▉        | 613/3257 [00:03<00:14, 176.71it/s]zero-shot inference:  19%|█▉        | 633/3257 [00:03<00:14, 181.99it/s]zero-shot inference:  20%|██        | 653/3257 [00:03<00:13, 186.26it/s]zero-shot inference:  21%|██        | 673/3257 [00:03<00:14, 182.89it/s]zero-shot inference:  21%|██▏       | 693/3257 [00:03<00:14, 179.11it/s]zero-shot inference:  22%|██▏       | 713/3257 [00:03<00:14, 179.85it/s]zero-shot inference:  23%|██▎       | 733/3257 [00:04<00:14, 176.49it/s]zero-shot inference:  23%|██▎       | 753/3257 [00:04<00:14, 176.10it/s]zero-shot inference:  24%|██▎       | 773/3257 [00:04<00:14, 171.62it/s]zero-shot inference:  24%|██▍       | 793/3257 [00:04<00:14, 173.98it/s]zero-shot inference:  25%|██▍       | 813/3257 [00:04<00:13, 176.21it/s]zero-shot inference:  26%|██▌       | 833/3257 [00:04<00:13, 174.79it/s]zero-shot inference:  26%|██▌       | 853/3257 [00:04<00:13, 176.95it/s]zero-shot inference:  27%|██▋       | 873/3257 [00:04<00:13, 174.18it/s]zero-shot inference:  27%|██▋       | 893/3257 [00:04<00:13, 177.14it/s]zero-shot inference:  28%|██▊       | 913/3257 [00:05<00:13, 174.03it/s]zero-shot inference:  29%|██▊       | 933/3257 [00:05<00:13, 174.07it/s]zero-shot inference:  29%|██▉       | 953/3257 [00:05<00:13, 176.80it/s]zero-shot inference:  30%|██▉       | 973/3257 [00:05<00:13, 174.80it/s]zero-shot inference:  30%|███       | 993/3257 [00:05<00:12, 174.67it/s]zero-shot inference:  31%|███       | 1013/3257 [00:05<00:12, 172.82it/s]zero-shot inference:  32%|███▏      | 1033/3257 [00:05<00:12, 171.28it/s]zero-shot inference:  32%|███▏      | 1053/3257 [00:05<00:12, 174.59it/s]zero-shot inference:  33%|███▎      | 1073/3257 [00:06<00:12, 175.63it/s]zero-shot inference:  34%|███▎      | 1093/3257 [00:06<00:12, 174.72it/s]zero-shot inference:  34%|███▍      | 1113/3257 [00:06<00:12, 176.94it/s]zero-shot inference:  35%|███▍      | 1133/3257 [00:06<00:11, 178.37it/s]zero-shot inference:  35%|███▌      | 1153/3257 [00:06<00:11, 178.82it/s]zero-shot inference:  36%|███▌      | 1173/3257 [00:06<00:11, 177.71it/s]zero-shot inference:  37%|███▋      | 1193/3257 [00:06<00:11, 176.41it/s]zero-shot inference:  37%|███▋      | 1213/3257 [00:06<00:11, 173.49it/s]zero-shot inference:  38%|███▊      | 1233/3257 [00:06<00:11, 173.79it/s]zero-shot inference:  38%|███▊      | 1253/3257 [00:07<00:11, 179.15it/s]zero-shot inference:  39%|███▉      | 1273/3257 [00:07<00:11, 178.51it/s]zero-shot inference:  40%|███▉      | 1293/3257 [00:07<00:10, 183.32it/s]zero-shot inference:  40%|████      | 1312/3257 [00:07<00:10, 183.07it/s]zero-shot inference:  41%|████      | 1331/3257 [00:07<00:10, 175.79it/s]zero-shot inference:  41%|████▏     | 1349/3257 [00:07<00:10, 174.67it/s]zero-shot inference:  42%|████▏     | 1369/3257 [00:07<00:10, 177.64it/s]zero-shot inference:  43%|████▎     | 1389/3257 [00:07<00:10, 180.46it/s]zero-shot inference:  43%|████▎     | 1408/3257 [00:07<00:10, 169.20it/s]zero-shot inference:  44%|████▍     | 1429/3257 [00:08<00:10, 172.78it/s]zero-shot inference:  45%|████▍     | 1453/3257 [00:08<00:09, 184.26it/s]zero-shot inference:  45%|████▌     | 1473/3257 [00:08<00:09, 180.46it/s]zero-shot inference:  46%|████▌     | 1493/3257 [00:08<00:10, 176.03it/s]zero-shot inference:  46%|████▋     | 1513/3257 [00:08<00:09, 177.56it/s]zero-shot inference:  47%|████▋     | 1533/3257 [00:08<00:09, 180.63it/s]zero-shot inference:  48%|████▊     | 1553/3257 [00:08<00:09, 179.48it/s]zero-shot inference:  48%|████▊     | 1573/3257 [00:08<00:09, 178.34it/s]zero-shot inference:  49%|████▉     | 1593/3257 [00:08<00:09, 182.79it/s]zero-shot inference:  50%|████▉     | 1613/3257 [00:09<00:09, 180.35it/s]zero-shot inference:  50%|█████     | 1633/3257 [00:09<00:09, 179.92it/s]zero-shot inference:  51%|█████     | 1653/3257 [00:09<00:08, 182.19it/s]zero-shot inference:  51%|█████▏    | 1673/3257 [00:09<00:08, 180.77it/s]zero-shot inference:  52%|█████▏    | 1693/3257 [00:09<00:08, 182.54it/s]zero-shot inference:  53%|█████▎    | 1713/3257 [00:09<00:08, 182.95it/s]zero-shot inference:  53%|█████▎    | 1733/3257 [00:09<00:08, 180.30it/s]zero-shot inference:  54%|█████▍    | 1753/3257 [00:09<00:08, 178.34it/s]zero-shot inference:  54%|█████▍    | 1773/3257 [00:09<00:08, 175.35it/s]zero-shot inference:  55%|█████▌    | 1793/3257 [00:10<00:08, 178.14it/s]zero-shot inference:  56%|█████▌    | 1813/3257 [00:10<00:08, 176.90it/s]zero-shot inference:  56%|█████▋    | 1833/3257 [00:10<00:08, 174.20it/s]zero-shot inference:  57%|█████▋    | 1851/3257 [00:10<00:08, 173.88it/s]zero-shot inference:  57%|█████▋    | 1869/3257 [00:10<00:08, 169.73it/s]zero-shot inference:  58%|█████▊    | 1889/3257 [00:10<00:08, 169.81it/s]zero-shot inference:  59%|█████▊    | 1909/3257 [00:10<00:07, 173.75it/s]zero-shot inference:  59%|█████▉    | 1929/3257 [00:10<00:07, 173.75it/s]zero-shot inference:  60%|█████▉    | 1949/3257 [00:10<00:07, 175.89it/s]zero-shot inference:  60%|██████    | 1969/3257 [00:11<00:07, 174.32it/s]zero-shot inference:  61%|██████    | 1989/3257 [00:11<00:07, 179.14it/s]zero-shot inference:  62%|██████▏   | 2009/3257 [00:11<00:06, 181.75it/s]zero-shot inference:  62%|██████▏   | 2029/3257 [00:11<00:06, 180.25it/s]zero-shot inference:  63%|██████▎   | 2049/3257 [00:11<00:06, 180.15it/s]zero-shot inference:  64%|██████▎   | 2069/3257 [00:11<00:06, 179.85it/s]zero-shot inference:  64%|██████▍   | 2089/3257 [00:11<00:06, 180.21it/s]zero-shot inference:  65%|██████▍   | 2109/3257 [00:11<00:06, 180.84it/s]zero-shot inference:  65%|██████▌   | 2129/3257 [00:11<00:06, 179.49it/s]zero-shot inference:  66%|██████▌   | 2149/3257 [00:12<00:06, 179.21it/s]zero-shot inference:  67%|██████▋   | 2169/3257 [00:12<00:06, 175.94it/s]zero-shot inference:  67%|██████▋   | 2189/3257 [00:12<00:06, 177.71it/s]zero-shot inference:  68%|██████▊   | 2209/3257 [00:12<00:05, 176.00it/s]zero-shot inference:  68%|██████▊   | 2229/3257 [00:12<00:05, 171.75it/s]zero-shot inference:  69%|██████▉   | 2249/3257 [00:12<00:05, 176.35it/s]zero-shot inference:  70%|██████▉   | 2267/3257 [00:12<00:08, 118.21it/s]zero-shot inference:  70%|███████   | 2282/3257 [00:13<00:12, 76.56it/s] zero-shot inference:  70%|███████   | 2294/3257 [00:13<00:16, 57.62it/s]zero-shot inference:  71%|███████   | 2303/3257 [00:13<00:17, 54.66it/s]zero-shot inference:  71%|███████   | 2311/3257 [00:14<00:18, 50.65it/s]zero-shot inference:  71%|███████   | 2318/3257 [00:14<00:20, 46.91it/s]zero-shot inference:  71%|███████▏  | 2324/3257 [00:14<00:19, 48.98it/s]zero-shot inference:  72%|███████▏  | 2330/3257 [00:14<00:21, 42.21it/s]zero-shot inference:  72%|███████▏  | 2335/3257 [00:14<00:21, 43.42it/s]zero-shot inference:  72%|███████▏  | 2340/3257 [00:14<00:24, 38.09it/s]zero-shot inference:  72%|███████▏  | 2345/3257 [00:15<00:26, 33.86it/s]zero-shot inference:  72%|███████▏  | 2350/3257 [00:15<00:24, 36.95it/s]zero-shot inference:  72%|███████▏  | 2355/3257 [00:15<00:22, 39.74it/s]zero-shot inference:  72%|███████▏  | 2360/3257 [00:15<00:21, 42.14it/s]zero-shot inference:  73%|███████▎  | 2365/3257 [00:15<00:25, 35.28it/s]zero-shot inference:  73%|███████▎  | 2369/3257 [00:15<00:25, 35.40it/s]zero-shot inference:  73%|███████▎  | 2373/3257 [00:15<00:24, 35.57it/s]zero-shot inference:  73%|███████▎  | 2377/3257 [00:16<00:28, 30.77it/s]zero-shot inference:  73%|███████▎  | 2382/3257 [00:16<00:24, 35.17it/s]zero-shot inference:  73%|███████▎  | 2387/3257 [00:16<00:22, 38.82it/s]zero-shot inference:  73%|███████▎  | 2392/3257 [00:16<00:20, 41.73it/s]zero-shot inference:  74%|███████▎  | 2397/3257 [00:16<00:24, 34.61it/s]zero-shot inference:  74%|███████▎  | 2401/3257 [00:16<00:23, 35.86it/s]zero-shot inference:  74%|███████▍  | 2407/3257 [00:16<00:20, 41.90it/s]zero-shot inference:  74%|███████▍  | 2412/3257 [00:16<00:19, 44.02it/s]zero-shot inference:  74%|███████▍  | 2417/3257 [00:17<00:23, 35.87it/s]zero-shot inference:  74%|███████▍  | 2422/3257 [00:17<00:21, 39.13it/s]zero-shot inference:  75%|███████▍  | 2427/3257 [00:17<00:20, 41.06it/s]zero-shot inference:  75%|███████▍  | 2432/3257 [00:17<00:19, 43.21it/s]zero-shot inference:  75%|███████▍  | 2437/3257 [00:17<00:23, 35.33it/s]zero-shot inference:  75%|███████▍  | 2441/3257 [00:17<00:22, 36.30it/s]zero-shot inference:  75%|███████▌  | 2445/3257 [00:17<00:21, 37.16it/s]zero-shot inference:  75%|███████▌  | 2449/3257 [00:17<00:21, 37.59it/s]zero-shot inference:  75%|███████▌  | 2453/3257 [00:17<00:21, 37.72it/s]zero-shot inference:  76%|███████▌  | 2469/3257 [00:18<00:11, 68.13it/s]zero-shot inference:  76%|███████▋  | 2489/3257 [00:18<00:07, 100.91it/s]zero-shot inference:  77%|███████▋  | 2509/3257 [00:18<00:06, 123.62it/s]zero-shot inference:  78%|███████▊  | 2529/3257 [00:18<00:05, 140.28it/s]zero-shot inference:  78%|███████▊  | 2549/3257 [00:18<00:04, 152.68it/s]zero-shot inference:  79%|███████▉  | 2569/3257 [00:18<00:04, 162.10it/s]zero-shot inference:  79%|███████▉  | 2589/3257 [00:18<00:03, 167.17it/s]zero-shot inference:  80%|████████  | 2609/3257 [00:18<00:03, 170.66it/s]zero-shot inference:  81%|████████  | 2629/3257 [00:18<00:03, 170.55it/s]zero-shot inference:  81%|████████▏ | 2647/3257 [00:19<00:03, 163.58it/s]zero-shot inference:  82%|████████▏ | 2664/3257 [00:19<00:04, 147.90it/s]zero-shot inference:  82%|████████▏ | 2680/3257 [00:19<00:04, 136.31it/s]zero-shot inference:  83%|████████▎ | 2694/3257 [00:19<00:04, 122.70it/s]zero-shot inference:  83%|████████▎ | 2707/3257 [00:19<00:04, 121.02it/s]zero-shot inference:  84%|████████▎ | 2720/3257 [00:19<00:04, 119.25it/s]zero-shot inference:  84%|████████▍ | 2733/3257 [00:19<00:04, 108.08it/s]zero-shot inference:  84%|████████▍ | 2745/3257 [00:19<00:04, 106.90it/s]zero-shot inference:  85%|████████▍ | 2757/3257 [00:20<00:04, 106.73it/s]zero-shot inference:  85%|████████▌ | 2769/3257 [00:20<00:04, 107.20it/s]zero-shot inference:  85%|████████▌ | 2781/3257 [00:20<00:04, 107.99it/s]zero-shot inference:  86%|████████▌ | 2797/3257 [00:20<00:04, 108.99it/s]zero-shot inference:  86%|████████▌ | 2809/3257 [00:20<00:04, 108.65it/s]zero-shot inference:  87%|████████▋ | 2821/3257 [00:20<00:03, 109.48it/s]zero-shot inference:  87%|████████▋ | 2833/3257 [00:20<00:03, 109.56it/s]zero-shot inference:  87%|████████▋ | 2845/3257 [00:20<00:03, 111.83it/s]zero-shot inference:  88%|████████▊ | 2857/3257 [00:21<00:03, 102.69it/s]zero-shot inference:  88%|████████▊ | 2869/3257 [00:21<00:03, 102.95it/s]zero-shot inference:  88%|████████▊ | 2881/3257 [00:21<00:03, 99.41it/s] zero-shot inference:  89%|████████▉ | 2893/3257 [00:21<00:03, 100.98it/s]zero-shot inference:  89%|████████▉ | 2905/3257 [00:21<00:03, 101.95it/s]zero-shot inference:  90%|████████▉ | 2917/3257 [00:21<00:03, 103.38it/s]zero-shot inference:  90%|████████▉ | 2929/3257 [00:21<00:03, 103.85it/s]zero-shot inference:  90%|█████████ | 2941/3257 [00:21<00:02, 105.75it/s]zero-shot inference:  91%|█████████ | 2953/3257 [00:21<00:02, 106.89it/s]zero-shot inference:  91%|█████████ | 2965/3257 [00:22<00:02, 110.18it/s]zero-shot inference:  91%|█████████▏| 2977/3257 [00:22<00:02, 110.72it/s]zero-shot inference:  92%|█████████▏| 2989/3257 [00:22<00:02, 111.38it/s]zero-shot inference:  92%|█████████▏| 3005/3257 [00:22<00:02, 115.22it/s]zero-shot inference:  93%|█████████▎| 3017/3257 [00:22<00:02, 112.00it/s]zero-shot inference:  93%|█████████▎| 3029/3257 [00:22<00:02, 108.78it/s]zero-shot inference:  93%|█████████▎| 3041/3257 [00:22<00:01, 110.36it/s]zero-shot inference:  94%|█████████▎| 3053/3257 [00:22<00:02, 91.46it/s] zero-shot inference:  94%|█████████▍| 3065/3257 [00:23<00:01, 96.35it/s]zero-shot inference:  94%|█████████▍| 3077/3257 [00:23<00:01, 100.11it/s]zero-shot inference:  95%|█████████▍| 3089/3257 [00:23<00:01, 103.23it/s]zero-shot inference:  95%|█████████▌| 3101/3257 [00:23<00:01, 104.63it/s]zero-shot inference:  96%|█████████▌| 3113/3257 [00:23<00:01, 104.86it/s]zero-shot inference:  96%|█████████▌| 3125/3257 [00:23<00:01, 105.67it/s]zero-shot inference:  96%|█████████▋| 3137/3257 [00:23<00:01, 105.09it/s]zero-shot inference:  97%|█████████▋| 3149/3257 [00:23<00:01, 103.20it/s]zero-shot inference:  97%|█████████▋| 3161/3257 [00:23<00:00, 101.47it/s]zero-shot inference:  97%|█████████▋| 3173/3257 [00:24<00:00, 99.34it/s] zero-shot inference:  98%|█████████▊| 3185/3257 [00:24<00:00, 100.02it/s]zero-shot inference:  98%|█████████▊| 3197/3257 [00:24<00:00, 99.39it/s] zero-shot inference:  99%|█████████▊| 3209/3257 [00:24<00:00, 100.79it/s]zero-shot inference:  99%|█████████▉| 3221/3257 [00:24<00:00, 105.78it/s]zero-shot inference:  99%|█████████▉| 3233/3257 [00:24<00:00, 102.90it/s]zero-shot inference: 100%|█████████▉| 3245/3257 [00:24<00:00, 101.73it/s]zero-shot inference: 100%|██████████| 3257/3257 [00:24<00:00, 130.93it/s]
+2026-12-19 09:53:48,878 INFO     [run_self_training_experiment.py:145] Done inferring zero-shot model on 3257 unlabeled elements
+2026-12-19 09:53:48,880 INFO     [run_self_training_experiment.py:174] Done collecting pseudo-labeled elements for self-training iteration 1: Counter({'ENTAILMENT': 128, 'CONTRADICTION': 128})
+2026-12-19 09:53:48,880 INFO     [run_self_training_experiment.py:178] Fine-tuning model 'models/deberta-large-mnli-zero-cls' on 256 pseudo-labeled texts
+Some weights of the model checkpoint at models/deberta-large-mnli-zero-cls were not used when initializing DebertaForSequenceClassification: ['config']
+- This IS expected if you are initializing DebertaForSequenceClassification from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing DebertaForSequenceClassification from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/transformers/optimization.py:306: FutureWarning: This implementation of AdamW is deprecated and will be removed in a future version. Use the PyTorch implementation torch.optim.AdamW instead, or set `no_deprecation_warning=True` to disable this warning
+  warnings.warn(
+***** Running training *****
+  Num examples = 256
+  Num Epochs = 1
+  Instantaneous batch size per device = 16
+  Total train batch size (w. parallel, distributed & accumulation) = 16
+  Gradient Accumulation steps = 1
+  Total optimization steps = 16
+  0%|          | 0/16 [00:00<?, ?it/s]  6%|▋         | 1/16 [00:00<00:12,  1.25it/s] 12%|█▎        | 2/16 [00:01<00:07,  1.90it/s] 19%|█▉        | 3/16 [00:01<00:05,  2.29it/s] 25%|██▌       | 4/16 [00:01<00:04,  2.53it/s] 31%|███▏      | 5/16 [00:02<00:04,  2.69it/s] 38%|███▊      | 6/16 [00:02<00:03,  2.79it/s] 44%|████▍     | 7/16 [00:02<00:03,  2.85it/s] 50%|█████     | 8/16 [00:03<00:02,  2.90it/s] 56%|█████▋    | 9/16 [00:03<00:02,  2.93it/s] 62%|██████▎   | 10/16 [00:03<00:02,  2.95it/s] 69%|██████▉   | 11/16 [00:04<00:01,  3.00it/s] 75%|███████▌  | 12/16 [00:04<00:01,  3.17it/s] 81%|████████▏ | 13/16 [00:04<00:00,  3.25it/s] 88%|████████▊ | 14/16 [00:04<00:00,  3.39it/s] 94%|█████████▍| 15/16 [00:05<00:00,  3.43it/s]100%|██████████| 16/16 [00:05<00:00,  3.30it/s]
+
+Training completed. Do not forget to share your model on huggingface.co/models =)
+
+
+                                               100%|██████████| 16/16 [00:05<00:00,  3.30it/s]100%|██████████| 16/16 [00:05<00:00,  2.88it/s]
+Saving model checkpoint to /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls
+Configuration saved in /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/config.json
+Model weights saved in /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/pytorch_model.bin
+tokenizer config file saved in /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/tokenizer_config.json
+Special tokens file saved in /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/special_tokens_map.json
+2026-12-19 09:54:07,840 INFO     [run_self_training_experiment.py:184] Done fine-tuning. Model for self-training iteration 1 saved to /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls.
+2026-12-19 09:54:07,840 INFO     [run_self_training_experiment.py:189] iteration 1: evaluating model /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls performance on test set
+Didn't find file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/added_tokens.json. We won't load it.
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/vocab.json
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/merges.txt
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/tokenizer.json
+loading file None
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/special_tokens_map.json
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/tokenizer_config.json
+loading configuration file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/config.json
+Model config DebertaConfig {
+  "_name_or_path": "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls",
+  "architectures": [
+    "DebertaForSequenceClassification"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 1024,
+  "id2label": {
+    "0": "CONTRADICTION",
+    "1": "NEUTRAL",
+    "2": "ENTAILMENT"
+  },
+  "initializer_range": 0.02,
+  "intermediate_size": 4096,
+  "label2id": {
+    "CONTRADICTION": 0,
+    "ENTAILMENT": 2,
+    "NEUTRAL": 1
+  },
+  "layer_norm_eps": 1e-07,
+  "max_position_embeddings": 512,
+  "max_relative_positions": -1,
+  "model_type": "deberta",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 24,
+  "pad_token_id": 0,
+  "pooler_dropout": 0,
+  "pooler_hidden_act": "gelu",
+  "pooler_hidden_size": 1024,
+  "pos_att_type": [
+    "c2p",
+    "p2c"
+  ],
+  "position_biased_input": false,
+  "relative_attention": true,
+  "torch_dtype": "float32",
+  "transformers_version": "4.20.0",
+  "type_vocab_size": 0,
+  "vocab_size": 50265
+}
+
+loading configuration file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/config.json
+Model config DebertaConfig {
+  "_name_or_path": "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls",
+  "architectures": [
+    "DebertaForSequenceClassification"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 1024,
+  "id2label": {
+    "0": "CONTRADICTION",
+    "1": "NEUTRAL",
+    "2": "ENTAILMENT"
+  },
+  "initializer_range": 0.02,
+  "intermediate_size": 4096,
+  "label2id": {
+    "CONTRADICTION": 0,
+    "ENTAILMENT": 2,
+    "NEUTRAL": 1
+  },
+  "layer_norm_eps": 1e-07,
+  "max_position_embeddings": 512,
+  "max_relative_positions": -1,
+  "model_type": "deberta",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 24,
+  "pad_token_id": 0,
+  "pooler_dropout": 0,
+  "pooler_hidden_act": "gelu",
+  "pooler_hidden_size": 1024,
+  "pos_att_type": [
+    "c2p",
+    "p2c"
+  ],
+  "position_biased_input": false,
+  "relative_attention": true,
+  "torch_dtype": "float32",
+  "transformers_version": "4.20.0",
+  "type_vocab_size": 0,
+  "vocab_size": 50265
+}
+
+loading weights file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/pytorch_model.bin
+All model checkpoint weights were used when initializing DebertaForSequenceClassification.
+
+All the weights of DebertaForSequenceClassification were initialized from the model checkpoint at /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use DebertaForSequenceClassification for predictions without further training.
+{'train_runtime': 5.5611, 'train_samples_per_second': 46.034, 'train_steps_per_second': 2.877, 'train_loss': 0.1887265294790268, 'epoch': 1.0}
+zero-shot inference:   0%|          | 0/1421 [00:00<?, ?it/s]zero-shot inference:   1%|          | 17/1421 [00:00<00:09, 149.90it/s]zero-shot inference:   3%|▎         | 37/1421 [00:00<00:08, 171.27it/s]zero-shot inference:   4%|▍         | 57/1421 [00:00<00:07, 175.24it/s]zero-shot inference:   5%|▌         | 77/1421 [00:00<00:07, 171.87it/s]zero-shot inference:   7%|▋         | 97/1421 [00:00<00:07, 175.61it/s]zero-shot inference:   8%|▊         | 117/1421 [00:00<00:07, 175.97it/s]zero-shot inference:  10%|▉         | 137/1421 [00:00<00:07, 177.73it/s]zero-shot inference:  11%|█         | 157/1421 [00:00<00:07, 180.14it/s]zero-shot inference:  12%|█▏        | 176/1421 [00:01<00:10, 113.79it/s]zero-shot inference:  13%|█▎        | 191/1421 [00:01<00:16, 74.88it/s] zero-shot inference:  14%|█▍        | 203/1421 [00:01<00:19, 63.15it/s]zero-shot inference:  15%|█▍        | 212/1421 [00:02<00:20, 58.55it/s]zero-shot inference:  15%|█▌        | 220/1421 [00:02<00:22, 53.19it/s]zero-shot inference:  16%|█▌        | 227/1421 [00:02<00:27, 42.75it/s]zero-shot inference:  16%|█▋        | 233/1421 [00:02<00:30, 39.49it/s]zero-shot inference:  17%|█▋        | 238/1421 [00:02<00:28, 41.10it/s]zero-shot inference:  17%|█▋        | 243/1421 [00:02<00:27, 42.71it/s]zero-shot inference:  18%|█▊        | 249/1421 [00:03<00:30, 38.38it/s]zero-shot inference:  18%|█▊        | 254/1421 [00:03<00:29, 40.13it/s]zero-shot inference:  18%|█▊        | 261/1421 [00:03<00:30, 38.48it/s]zero-shot inference:  19%|█▉        | 269/1421 [00:03<00:29, 39.27it/s]zero-shot inference:  19%|█▉        | 274/1421 [00:03<00:27, 41.36it/s]zero-shot inference:  20%|█▉        | 279/1421 [00:03<00:26, 43.24it/s]zero-shot inference:  20%|█▉        | 284/1421 [00:03<00:25, 44.83it/s]zero-shot inference:  20%|██        | 289/1421 [00:04<00:31, 36.36it/s]zero-shot inference:  21%|██        | 297/1421 [00:04<00:29, 38.13it/s]zero-shot inference:  21%|██▏       | 303/1421 [00:04<00:26, 42.67it/s]zero-shot inference:  22%|██▏       | 308/1421 [00:04<00:25, 44.35it/s]zero-shot inference:  22%|██▏       | 313/1421 [00:04<00:30, 36.70it/s]zero-shot inference:  22%|██▏       | 318/1421 [00:04<00:28, 39.07it/s]zero-shot inference:  23%|██▎       | 325/1421 [00:05<00:28, 37.99it/s]zero-shot inference:  23%|██▎       | 331/1421 [00:05<00:25, 42.76it/s]zero-shot inference:  24%|██▎       | 336/1421 [00:05<00:24, 44.46it/s]zero-shot inference:  24%|██▍       | 341/1421 [00:05<00:29, 36.23it/s]zero-shot inference:  25%|██▍       | 349/1421 [00:05<00:28, 37.96it/s]zero-shot inference:  25%|██▌       | 357/1421 [00:05<00:27, 38.67it/s]zero-shot inference:  26%|██▌       | 363/1421 [00:05<00:24, 42.88it/s]zero-shot inference:  26%|██▌       | 368/1421 [00:06<00:24, 43.86it/s]zero-shot inference:  26%|██▌       | 373/1421 [00:06<00:24, 42.88it/s]zero-shot inference:  27%|██▋       | 389/1421 [00:06<00:14, 69.61it/s]zero-shot inference:  29%|██▊       | 405/1421 [00:06<00:11, 91.84it/s]zero-shot inference:  30%|██▉       | 425/1421 [00:06<00:08, 114.96it/s]zero-shot inference:  31%|███▏      | 445/1421 [00:06<00:07, 132.75it/s]zero-shot inference:  33%|███▎      | 465/1421 [00:06<00:06, 145.94it/s]zero-shot inference:  34%|███▍      | 480/1421 [00:06<00:06, 136.65it/s]zero-shot inference:  35%|███▍      | 494/1421 [00:07<00:07, 118.03it/s]zero-shot inference:  36%|███▌      | 507/1421 [00:07<00:08, 114.23it/s]zero-shot inference:  37%|███▋      | 519/1421 [00:07<00:08, 110.50it/s]zero-shot inference:  37%|███▋      | 531/1421 [00:07<00:08, 103.90it/s]zero-shot inference:  38%|███▊      | 542/1421 [00:07<00:08, 100.43it/s]zero-shot inference:  39%|███▉      | 553/1421 [00:07<00:09, 95.84it/s] zero-shot inference:  40%|███▉      | 565/1421 [00:07<00:08, 95.12it/s]zero-shot inference:  41%|████      | 577/1421 [00:07<00:08, 95.76it/s]zero-shot inference:  41%|████▏     | 589/1421 [00:08<00:08, 94.96it/s]zero-shot inference:  42%|████▏     | 601/1421 [00:08<00:08, 93.96it/s]zero-shot inference:  43%|████▎     | 613/1421 [00:08<00:08, 94.12it/s]zero-shot inference:  44%|████▍     | 625/1421 [00:08<00:08, 99.29it/s]zero-shot inference:  45%|████▍     | 637/1421 [00:08<00:07, 101.42it/s]zero-shot inference:  46%|████▌     | 649/1421 [00:08<00:07, 99.99it/s] zero-shot inference:  47%|████▋     | 661/1421 [00:08<00:07, 96.79it/s]zero-shot inference:  47%|████▋     | 673/1421 [00:08<00:07, 95.66it/s]zero-shot inference:  48%|████▊     | 685/1421 [00:09<00:07, 93.08it/s]zero-shot inference:  49%|████▉     | 697/1421 [00:09<00:07, 94.05it/s]zero-shot inference:  50%|████▉     | 709/1421 [00:09<00:07, 94.65it/s]zero-shot inference:  51%|█████     | 721/1421 [00:09<00:07, 97.81it/s]zero-shot inference:  52%|█████▏    | 733/1421 [00:09<00:06, 99.15it/s]zero-shot inference:  52%|█████▏    | 745/1421 [00:09<00:06, 101.82it/s]zero-shot inference:  53%|█████▎    | 757/1421 [00:09<00:06, 104.03it/s]zero-shot inference:  54%|█████▍    | 769/1421 [00:09<00:06, 104.99it/s]zero-shot inference:  55%|█████▍    | 781/1421 [00:09<00:05, 108.63it/s]zero-shot inference:  56%|█████▌    | 793/1421 [00:10<00:05, 106.56it/s]zero-shot inference:  57%|█████▋    | 805/1421 [00:10<00:05, 105.94it/s]zero-shot inference:  57%|█████▋    | 817/1421 [00:10<00:05, 104.08it/s]zero-shot inference:  58%|█████▊    | 829/1421 [00:10<00:05, 101.99it/s]zero-shot inference:  59%|█████▉    | 841/1421 [00:10<00:05, 104.57it/s]zero-shot inference:  60%|██████    | 853/1421 [00:10<00:05, 100.81it/s]zero-shot inference:  61%|██████    | 865/1421 [00:10<00:05, 100.00it/s]zero-shot inference:  62%|██████▏   | 877/1421 [00:10<00:05, 100.43it/s]zero-shot inference:  63%|██████▎   | 889/1421 [00:11<00:05, 102.33it/s]zero-shot inference:  63%|██████▎   | 901/1421 [00:11<00:05, 103.74it/s]zero-shot inference:  64%|██████▍   | 913/1421 [00:11<00:04, 101.83it/s]zero-shot inference:  65%|██████▌   | 925/1421 [00:11<00:05, 97.84it/s] zero-shot inference:  66%|██████▌   | 937/1421 [00:11<00:04, 101.49it/s]zero-shot inference:  67%|██████▋   | 949/1421 [00:11<00:04, 103.65it/s]zero-shot inference:  68%|██████▊   | 961/1421 [00:11<00:04, 100.92it/s]zero-shot inference:  68%|██████▊   | 973/1421 [00:11<00:04, 102.79it/s]zero-shot inference:  69%|██████▉   | 985/1421 [00:11<00:04, 103.74it/s]zero-shot inference:  70%|███████   | 997/1421 [00:12<00:04, 105.86it/s]zero-shot inference:  71%|███████   | 1009/1421 [00:12<00:04, 95.18it/s]zero-shot inference:  72%|███████▏  | 1021/1421 [00:12<00:04, 96.05it/s]zero-shot inference:  73%|███████▎  | 1033/1421 [00:12<00:03, 98.29it/s]zero-shot inference:  74%|███████▎  | 1045/1421 [00:12<00:03, 100.41it/s]zero-shot inference:  74%|███████▍  | 1057/1421 [00:12<00:03, 99.59it/s] zero-shot inference:  75%|███████▌  | 1069/1421 [00:12<00:03, 101.81it/s]zero-shot inference:  76%|███████▌  | 1081/1421 [00:12<00:03, 102.49it/s]zero-shot inference:  77%|███████▋  | 1093/1421 [00:13<00:03, 103.49it/s]zero-shot inference:  78%|███████▊  | 1105/1421 [00:13<00:03, 98.61it/s] zero-shot inference:  79%|███████▊  | 1117/1421 [00:13<00:03, 98.80it/s]zero-shot inference:  79%|███████▉  | 1129/1421 [00:13<00:03, 97.21it/s]zero-shot inference:  80%|████████  | 1141/1421 [00:13<00:02, 97.44it/s]zero-shot inference:  81%|████████  | 1153/1421 [00:13<00:02, 97.91it/s]zero-shot inference:  82%|████████▏ | 1165/1421 [00:13<00:02, 100.93it/s]zero-shot inference:  83%|████████▎ | 1177/1421 [00:13<00:02, 101.30it/s]zero-shot inference:  84%|████████▎ | 1189/1421 [00:14<00:02, 105.07it/s]zero-shot inference:  85%|████████▍ | 1201/1421 [00:14<00:02, 101.81it/s]zero-shot inference:  85%|████████▌ | 1213/1421 [00:14<00:02, 99.08it/s] zero-shot inference:  86%|████████▌ | 1225/1421 [00:14<00:01, 99.15it/s]zero-shot inference:  87%|████████▋ | 1237/1421 [00:14<00:01, 99.36it/s]zero-shot inference:  88%|████████▊ | 1249/1421 [00:14<00:01, 99.47it/s]zero-shot inference:  89%|████████▊ | 1261/1421 [00:14<00:01, 98.95it/s]zero-shot inference:  90%|████████▉ | 1273/1421 [00:14<00:01, 97.26it/s]zero-shot inference:  90%|█████████ | 1285/1421 [00:15<00:01, 98.36it/s]zero-shot inference:  91%|█████████▏| 1297/1421 [00:15<00:01, 96.79it/s]zero-shot inference:  92%|█████████▏| 1309/1421 [00:15<00:01, 96.78it/s]zero-shot inference:  93%|█████████▎| 1321/1421 [00:15<00:01, 98.86it/s]zero-shot inference:  94%|█████████▍| 1333/1421 [00:15<00:00, 95.35it/s]zero-shot inference:  95%|█████████▍| 1345/1421 [00:15<00:00, 92.84it/s]zero-shot inference:  95%|█████████▌| 1357/1421 [00:15<00:00, 94.48it/s]zero-shot inference:  96%|█████████▋| 1369/1421 [00:15<00:00, 96.35it/s]zero-shot inference:  97%|█████████▋| 1381/1421 [00:16<00:00, 95.55it/s]zero-shot inference:  98%|█████████▊| 1393/1421 [00:16<00:00, 98.39it/s]zero-shot inference:  99%|█████████▊| 1403/1421 [00:16<00:00, 98.11it/s]zero-shot inference:  99%|█████████▉| 1413/1421 [00:16<00:00, 93.69it/s]zero-shot inference: 100%|██████████| 1421/1421 [00:16<00:00, 86.53it/s]
+2026-12-19 09:54:30,346 INFO     [evaluate.py:64] {'iteration': 1, 'setting_name': 'new_data_tweet_emotion_models/deberta-large-mnli-zero-cls_2_10000_0.01_take_random_2e-05_16_256_iter_1', 'self_training_set_size': 256, 'experiment_name': 'new_data', 'dataset_name': 'tweet_emotion', 'base_model': 'models/deberta-large-mnli-zero-cls', 'num_iterations': 2, 'dataset_subset_size': 10000, 'sample_ratio': 0.01, 'negative_sampling_strategy': 'take_random', 'learning_rate': 2e-05, 'train_batch_size': 16, 'infer_batch_size': 16, 'max_length': 256, 'seed': 0, 'delete_models': False, 'accuracy': 0.6622097114707952, 'evaluation_size': 1421, "'anger' precision": 0.8633257403189066, "'anger' recall": 0.6792114695340502, "'anger' f1": 0.7602808425275828, "'joy' precision": 0.8613861386138614, "'joy' recall": 0.4860335195530726, "'joy' f1": 0.6214285714285714, "'optimism' precision": 0.2648648648648649, "'optimism' recall": 0.7967479674796748, "'optimism' f1": 0.3975659229208925, "'sadness' precision": 0.7073170731707317, "'sadness' recall": 0.7591623036649214, "'sadness' f1": 0.7323232323232324, 'macro avg precision': 0.6742234542420911, 'macro avg recall': 0.6802888150579298, 'macro avg f1': 0.6278996423000698, 'weighted avg precision': 0.7690960598531388, 'weighted avg recall': 0.6622097114707952, 'weighted avg f1': 0.6863872075781593}
+2026-12-19 09:54:30,397 INFO     [run_self_training_experiment.py:142] Inferring with zero-shot model '/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls' on 3257 unlabeled elements)
+Didn't find file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/added_tokens.json. We won't load it.
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/vocab.json
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/merges.txt
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/tokenizer.json
+loading file None
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/special_tokens_map.json
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/tokenizer_config.json
+loading configuration file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/config.json
+Model config DebertaConfig {
+  "_name_or_path": "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls",
+  "architectures": [
+    "DebertaForSequenceClassification"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 1024,
+  "id2label": {
+    "0": "CONTRADICTION",
+    "1": "NEUTRAL",
+    "2": "ENTAILMENT"
+  },
+  "initializer_range": 0.02,
+  "intermediate_size": 4096,
+  "label2id": {
+    "CONTRADICTION": 0,
+    "ENTAILMENT": 2,
+    "NEUTRAL": 1
+  },
+  "layer_norm_eps": 1e-07,
+  "max_position_embeddings": 512,
+  "max_relative_positions": -1,
+  "model_type": "deberta",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 24,
+  "pad_token_id": 0,
+  "pooler_dropout": 0,
+  "pooler_hidden_act": "gelu",
+  "pooler_hidden_size": 1024,
+  "pos_att_type": [
+    "c2p",
+    "p2c"
+  ],
+  "position_biased_input": false,
+  "relative_attention": true,
+  "torch_dtype": "float32",
+  "transformers_version": "4.20.0",
+  "type_vocab_size": 0,
+  "vocab_size": 50265
+}
+
+loading configuration file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/config.json
+Model config DebertaConfig {
+  "_name_or_path": "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls",
+  "architectures": [
+    "DebertaForSequenceClassification"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 1024,
+  "id2label": {
+    "0": "CONTRADICTION",
+    "1": "NEUTRAL",
+    "2": "ENTAILMENT"
+  },
+  "initializer_range": 0.02,
+  "intermediate_size": 4096,
+  "label2id": {
+    "CONTRADICTION": 0,
+    "ENTAILMENT": 2,
+    "NEUTRAL": 1
+  },
+  "layer_norm_eps": 1e-07,
+  "max_position_embeddings": 512,
+  "max_relative_positions": -1,
+  "model_type": "deberta",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 24,
+  "pad_token_id": 0,
+  "pooler_dropout": 0,
+  "pooler_hidden_act": "gelu",
+  "pooler_hidden_size": 1024,
+  "pos_att_type": [
+    "c2p",
+    "p2c"
+  ],
+  "position_biased_input": false,
+  "relative_attention": true,
+  "torch_dtype": "float32",
+  "transformers_version": "4.20.0",
+  "type_vocab_size": 0,
+  "vocab_size": 50265
+}
+
+loading weights file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls/pytorch_model.bin
+All model checkpoint weights were used when initializing DebertaForSequenceClassification.
+
+All the weights of DebertaForSequenceClassification were initialized from the model checkpoint at /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/8658d0b6-7634-4a0a-9993-df4ac75a6de8_fine_tuned_models_deberta-large-mnli-zero-cls.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use DebertaForSequenceClassification for predictions without further training.
+zero-shot inference:   0%|          | 0/3257 [00:00<?, ?it/s]zero-shot inference:   0%|          | 9/3257 [00:00<00:46, 70.46it/s]zero-shot inference:   1%|          | 21/3257 [00:00<00:34, 92.95it/s]zero-shot inference:   1%|          | 33/3257 [00:00<00:34, 93.92it/s]zero-shot inference:   1%|▏         | 45/3257 [00:00<00:32, 99.52it/s]zero-shot inference:   2%|▏         | 57/3257 [00:00<00:32, 97.22it/s]zero-shot inference:   2%|▏         | 69/3257 [00:00<00:31, 101.23it/s]zero-shot inference:   2%|▏         | 81/3257 [00:00<00:32, 99.18it/s] zero-shot inference:   3%|▎         | 93/3257 [00:00<00:32, 96.88it/s]zero-shot inference:   3%|▎         | 105/3257 [00:01<00:32, 96.16it/s]zero-shot inference:   4%|▎         | 117/3257 [00:01<00:31, 100.30it/s]zero-shot inference:   4%|▍         | 129/3257 [00:01<00:31, 98.15it/s] zero-shot inference:   4%|▍         | 141/3257 [00:01<00:32, 96.03it/s]zero-shot inference:   5%|▍         | 151/3257 [00:01<00:32, 94.68it/s]zero-shot inference:   5%|▍         | 161/3257 [00:01<00:34, 88.71it/s]zero-shot inference:   5%|▌         | 173/3257 [00:01<00:33, 90.84it/s]zero-shot inference:   6%|▌         | 185/3257 [00:01<00:32, 93.85it/s]zero-shot inference:   6%|▌         | 197/3257 [00:02<00:31, 96.33it/s]zero-shot inference:   6%|▋         | 209/3257 [00:02<00:30, 98.77it/s]zero-shot inference:   7%|▋         | 221/3257 [00:02<00:31, 97.25it/s]zero-shot inference:   7%|▋         | 233/3257 [00:02<00:30, 98.35it/s]zero-shot inference:   8%|▊         | 245/3257 [00:02<00:29, 100.53it/s]zero-shot inference:   8%|▊         | 257/3257 [00:02<00:29, 103.23it/s]zero-shot inference:   8%|▊         | 269/3257 [00:02<00:29, 102.04it/s]zero-shot inference:   9%|▊         | 281/3257 [00:02<00:29, 100.26it/s]zero-shot inference:   9%|▉         | 293/3257 [00:03<00:30, 96.84it/s] zero-shot inference:   9%|▉         | 305/3257 [00:03<00:29, 99.74it/s]zero-shot inference:  10%|▉         | 317/3257 [00:03<00:30, 97.89it/s]zero-shot inference:  10%|█         | 329/3257 [00:03<00:29, 100.63it/s]zero-shot inference:  10%|█         | 341/3257 [00:03<00:29, 97.99it/s] zero-shot inference:  11%|█         | 353/3257 [00:03<00:28, 101.48it/s]zero-shot inference:  11%|█         | 365/3257 [00:03<00:28, 102.61it/s]zero-shot inference:  12%|█▏        | 377/3257 [00:03<00:27, 103.34it/s]zero-shot inference:  12%|█▏        | 389/3257 [00:03<00:27, 104.55it/s]zero-shot inference:  12%|█▏        | 401/3257 [00:04<00:27, 104.46it/s]zero-shot inference:  13%|█▎        | 413/3257 [00:04<00:28, 101.28it/s]zero-shot inference:  13%|█▎        | 425/3257 [00:04<00:28, 100.15it/s]zero-shot inference:  13%|█▎        | 437/3257 [00:04<00:27, 100.82it/s]zero-shot inference:  14%|█▍        | 449/3257 [00:04<00:28, 100.09it/s]zero-shot inference:  14%|█▍        | 461/3257 [00:04<00:27, 102.44it/s]zero-shot inference:  15%|█▍        | 473/3257 [00:04<00:26, 103.35it/s]zero-shot inference:  15%|█▍        | 485/3257 [00:04<00:26, 102.70it/s]zero-shot inference:  15%|█▌        | 497/3257 [00:05<00:26, 102.72it/s]zero-shot inference:  16%|█▌        | 509/3257 [00:05<00:27, 99.30it/s] zero-shot inference:  16%|█▌        | 521/3257 [00:05<00:27, 98.80it/s]zero-shot inference:  16%|█▋        | 533/3257 [00:05<00:28, 96.46it/s]zero-shot inference:  17%|█▋        | 545/3257 [00:05<00:28, 95.45it/s]zero-shot inference:  17%|█▋        | 557/3257 [00:05<00:28, 94.83it/s]zero-shot inference:  17%|█▋        | 569/3257 [00:05<00:27, 96.80it/s]zero-shot inference:  18%|█▊        | 581/3257 [00:05<00:27, 97.48it/s]zero-shot inference:  18%|█▊        | 593/3257 [00:06<00:27, 96.88it/s]zero-shot inference:  19%|█▊        | 605/3257 [00:06<00:26, 98.50it/s]zero-shot inference:  19%|█▉        | 617/3257 [00:06<00:26, 97.92it/s]zero-shot inference:  19%|█▉        | 629/3257 [00:06<00:27, 96.90it/s]zero-shot inference:  20%|█▉        | 641/3257 [00:06<00:26, 98.00it/s]zero-shot inference:  20%|██        | 653/3257 [00:06<00:26, 100.10it/s]zero-shot inference:  20%|██        | 665/3257 [00:06<00:26, 99.10it/s] zero-shot inference:  21%|██        | 677/3257 [00:06<00:25, 101.16it/s]zero-shot inference:  21%|██        | 689/3257 [00:06<00:25, 100.29it/s]zero-shot inference:  22%|██▏       | 701/3257 [00:07<00:25, 101.91it/s]zero-shot inference:  22%|██▏       | 713/3257 [00:07<00:25, 100.99it/s]zero-shot inference:  22%|██▏       | 725/3257 [00:07<00:25, 100.11it/s]zero-shot inference:  23%|██▎       | 737/3257 [00:07<00:26, 96.23it/s] zero-shot inference:  23%|██▎       | 749/3257 [00:07<00:25, 98.93it/s]zero-shot inference:  23%|██▎       | 761/3257 [00:07<00:25, 98.35it/s]zero-shot inference:  24%|██▎       | 773/3257 [00:07<00:24, 100.02it/s]zero-shot inference:  24%|██▍       | 785/3257 [00:07<00:24, 100.57it/s]zero-shot inference:  24%|██▍       | 797/3257 [00:08<00:24, 101.23it/s]zero-shot inference:  25%|██▍       | 809/3257 [00:08<00:24, 99.74it/s] zero-shot inference:  25%|██▌       | 821/3257 [00:08<00:24, 100.96it/s]zero-shot inference:  26%|██▌       | 833/3257 [00:08<00:23, 102.10it/s]zero-shot inference:  26%|██▌       | 849/3257 [00:08<00:21, 109.50it/s]zero-shot inference:  26%|██▋       | 861/3257 [00:08<00:21, 109.89it/s]zero-shot inference:  27%|██▋       | 873/3257 [00:08<00:22, 105.00it/s]zero-shot inference:  27%|██▋       | 885/3257 [00:08<00:23, 101.36it/s]zero-shot inference:  28%|██▊       | 897/3257 [00:09<00:23, 98.39it/s] zero-shot inference:  28%|██▊       | 909/3257 [00:09<00:24, 97.52it/s]zero-shot inference:  28%|██▊       | 921/3257 [00:09<00:23, 98.40it/s]zero-shot inference:  29%|██▊       | 933/3257 [00:09<00:22, 102.77it/s]zero-shot inference:  29%|██▉       | 945/3257 [00:09<00:22, 101.40it/s]zero-shot inference:  29%|██▉       | 957/3257 [00:09<00:22, 101.75it/s]zero-shot inference:  30%|██▉       | 969/3257 [00:09<00:22, 100.13it/s]zero-shot inference:  30%|███       | 981/3257 [00:09<00:21, 103.48it/s]zero-shot inference:  30%|███       | 993/3257 [00:09<00:22, 101.73it/s]zero-shot inference:  31%|███       | 1005/3257 [00:10<00:22, 99.40it/s]zero-shot inference:  31%|███       | 1017/3257 [00:10<00:22, 98.50it/s]zero-shot inference:  32%|███▏      | 1029/3257 [00:10<00:22, 100.89it/s]zero-shot inference:  32%|███▏      | 1041/3257 [00:10<00:21, 101.87it/s]zero-shot inference:  32%|███▏      | 1053/3257 [00:10<00:21, 103.56it/s]zero-shot inference:  33%|███▎      | 1065/3257 [00:10<00:21, 102.87it/s]zero-shot inference:  33%|███▎      | 1077/3257 [00:10<00:21, 102.57it/s]zero-shot inference:  33%|███▎      | 1089/3257 [00:10<00:21, 101.78it/s]zero-shot inference:  34%|███▍      | 1101/3257 [00:11<00:21, 100.23it/s]zero-shot inference:  34%|███▍      | 1113/3257 [00:11<00:21, 99.64it/s] zero-shot inference:  35%|███▍      | 1125/3257 [00:11<00:21, 97.91it/s]zero-shot inference:  35%|███▍      | 1137/3257 [00:11<00:21, 98.91it/s]zero-shot inference:  35%|███▌      | 1149/3257 [00:11<00:21, 97.91it/s]zero-shot inference:  36%|███▌      | 1161/3257 [00:11<00:21, 96.77it/s]zero-shot inference:  36%|███▌      | 1173/3257 [00:11<00:21, 97.99it/s]zero-shot inference:  36%|███▋      | 1185/3257 [00:11<00:21, 97.99it/s]zero-shot inference:  37%|███▋      | 1197/3257 [00:12<00:20, 100.31it/s]zero-shot inference:  37%|███▋      | 1209/3257 [00:12<00:21, 97.34it/s] zero-shot inference:  37%|███▋      | 1221/3257 [00:12<00:20, 98.04it/s]zero-shot inference:  38%|███▊      | 1233/3257 [00:12<00:20, 99.00it/s]zero-shot inference:  38%|███▊      | 1245/3257 [00:12<00:20, 99.96it/s]zero-shot inference:  39%|███▊      | 1257/3257 [00:12<00:19, 102.08it/s]zero-shot inference:  39%|███▉      | 1269/3257 [00:12<00:19, 100.95it/s]zero-shot inference:  39%|███▉      | 1281/3257 [00:12<00:19, 103.79it/s]zero-shot inference:  40%|███▉      | 1293/3257 [00:12<00:18, 104.60it/s]zero-shot inference:  40%|████      | 1305/3257 [00:13<00:20, 97.09it/s] zero-shot inference:  40%|████      | 1317/3257 [00:13<00:19, 98.41it/s]zero-shot inference:  41%|████      | 1329/3257 [00:13<00:20, 95.58it/s]zero-shot inference:  41%|████      | 1341/3257 [00:13<00:18, 101.50it/s]zero-shot inference:  42%|████▏     | 1353/3257 [00:13<00:18, 104.21it/s]zero-shot inference:  42%|████▏     | 1365/3257 [00:13<00:18, 101.88it/s]zero-shot inference:  42%|████▏     | 1377/3257 [00:13<00:19, 98.26it/s] zero-shot inference:  43%|████▎     | 1389/3257 [00:13<00:19, 97.06it/s]zero-shot inference:  43%|████▎     | 1401/3257 [00:14<00:18, 100.53it/s]zero-shot inference:  43%|████▎     | 1413/3257 [00:14<00:18, 101.01it/s]zero-shot inference:  44%|████▍     | 1425/3257 [00:14<00:17, 102.23it/s]zero-shot inference:  44%|████▍     | 1437/3257 [00:14<00:18, 100.94it/s]zero-shot inference:  44%|████▍     | 1449/3257 [00:14<00:17, 103.79it/s]zero-shot inference:  45%|████▍     | 1465/3257 [00:14<00:15, 117.57it/s]zero-shot inference:  46%|████▌     | 1485/3257 [00:14<00:13, 131.77it/s]zero-shot inference:  46%|████▌     | 1505/3257 [00:14<00:12, 144.60it/s]zero-shot inference:  47%|████▋     | 1525/3257 [00:14<00:11, 152.93it/s]zero-shot inference:  47%|████▋     | 1545/3257 [00:15<00:10, 159.72it/s]zero-shot inference:  48%|████▊     | 1565/3257 [00:15<00:10, 162.60it/s]zero-shot inference:  49%|████▊     | 1585/3257 [00:15<00:09, 167.39it/s]zero-shot inference:  49%|████▉     | 1605/3257 [00:15<00:09, 167.34it/s]zero-shot inference:  50%|████▉     | 1625/3257 [00:15<00:09, 170.30it/s]zero-shot inference:  51%|█████     | 1645/3257 [00:15<00:09, 172.22it/s]zero-shot inference:  51%|█████     | 1665/3257 [00:15<00:09, 171.64it/s]zero-shot inference:  52%|█████▏    | 1685/3257 [00:15<00:09, 172.57it/s]zero-shot inference:  52%|█████▏    | 1705/3257 [00:16<00:09, 171.83it/s]zero-shot inference:  53%|█████▎    | 1725/3257 [00:16<00:08, 174.27it/s]zero-shot inference:  54%|█████▎    | 1743/3257 [00:16<00:08, 173.83it/s]zero-shot inference:  54%|█████▍    | 1761/3257 [00:16<00:08, 169.39it/s]zero-shot inference:  55%|█████▍    | 1781/3257 [00:16<00:08, 169.09it/s]zero-shot inference:  55%|█████▌    | 1801/3257 [00:16<00:08, 169.24it/s]zero-shot inference:  56%|█████▌    | 1821/3257 [00:16<00:08, 169.64it/s]zero-shot inference:  57%|█████▋    | 1841/3257 [00:16<00:08, 166.96it/s]zero-shot inference:  57%|█████▋    | 1858/3257 [00:16<00:08, 167.16it/s]zero-shot inference:  58%|█████▊    | 1877/3257 [00:17<00:08, 165.51it/s]zero-shot inference:  58%|█████▊    | 1897/3257 [00:17<00:08, 166.77it/s]zero-shot inference:  59%|█████▉    | 1917/3257 [00:17<00:07, 168.17it/s]zero-shot inference:  59%|█████▉    | 1937/3257 [00:17<00:07, 167.78it/s]zero-shot inference:  60%|██████    | 1957/3257 [00:17<00:07, 169.68it/s]zero-shot inference:  61%|██████    | 1977/3257 [00:17<00:07, 174.89it/s]zero-shot inference:  61%|██████▏   | 1997/3257 [00:17<00:07, 175.08it/s]zero-shot inference:  62%|██████▏   | 2017/3257 [00:17<00:07, 173.74it/s]zero-shot inference:  63%|██████▎   | 2037/3257 [00:17<00:07, 173.72it/s]zero-shot inference:  63%|██████▎   | 2057/3257 [00:18<00:06, 172.29it/s]zero-shot inference:  64%|██████▍   | 2077/3257 [00:18<00:06, 173.53it/s]zero-shot inference:  64%|██████▍   | 2097/3257 [00:18<00:06, 173.04it/s]zero-shot inference:  65%|██████▍   | 2117/3257 [00:18<00:06, 172.08it/s]zero-shot inference:  66%|██████▌   | 2137/3257 [00:18<00:06, 169.25it/s]zero-shot inference:  66%|██████▌   | 2157/3257 [00:18<00:06, 173.64it/s]zero-shot inference:  67%|██████▋   | 2175/3257 [00:18<00:06, 174.71it/s]zero-shot inference:  67%|██████▋   | 2193/3257 [00:18<00:06, 170.75it/s]zero-shot inference:  68%|██████▊   | 2213/3257 [00:19<00:06, 167.74it/s]zero-shot inference:  69%|██████▊   | 2233/3257 [00:19<00:06, 169.37it/s]zero-shot inference:  69%|██████▉   | 2253/3257 [00:19<00:05, 170.65it/s]zero-shot inference:  70%|██████▉   | 2273/3257 [00:19<00:05, 169.49it/s]zero-shot inference:  70%|███████   | 2293/3257 [00:19<00:05, 170.71it/s]zero-shot inference:  71%|███████   | 2313/3257 [00:19<00:05, 169.56it/s]zero-shot inference:  72%|███████▏  | 2333/3257 [00:19<00:05, 171.45it/s]zero-shot inference:  72%|███████▏  | 2353/3257 [00:19<00:05, 169.64it/s]zero-shot inference:  73%|███████▎  | 2370/3257 [00:19<00:05, 168.25it/s]zero-shot inference:  73%|███████▎  | 2387/3257 [00:20<00:05, 168.17it/s]zero-shot inference:  74%|███████▍  | 2405/3257 [00:20<00:05, 166.20it/s]zero-shot inference:  74%|███████▍  | 2425/3257 [00:20<00:04, 167.07it/s]zero-shot inference:  75%|███████▌  | 2445/3257 [00:20<00:04, 169.67it/s]zero-shot inference:  76%|███████▌  | 2465/3257 [00:20<00:04, 169.53it/s]zero-shot inference:  76%|███████▋  | 2485/3257 [00:20<00:04, 172.15it/s]zero-shot inference:  77%|███████▋  | 2505/3257 [00:20<00:04, 173.02it/s]zero-shot inference:  78%|███████▊  | 2525/3257 [00:20<00:04, 172.66it/s]zero-shot inference:  78%|███████▊  | 2545/3257 [00:20<00:04, 172.06it/s]zero-shot inference:  79%|███████▉  | 2565/3257 [00:21<00:04, 172.37it/s]zero-shot inference:  79%|███████▉  | 2585/3257 [00:21<00:03, 171.67it/s]zero-shot inference:  80%|███████▉  | 2605/3257 [00:21<00:03, 171.49it/s]zero-shot inference:  81%|████████  | 2625/3257 [00:21<00:03, 172.76it/s]zero-shot inference:  81%|████████  | 2645/3257 [00:21<00:03, 169.88it/s]zero-shot inference:  82%|████████▏ | 2665/3257 [00:21<00:03, 171.65it/s]zero-shot inference:  82%|████████▏ | 2685/3257 [00:21<00:03, 171.38it/s]zero-shot inference:  83%|████████▎ | 2705/3257 [00:21<00:03, 170.30it/s]zero-shot inference:  84%|████████▎ | 2725/3257 [00:22<00:03, 169.03it/s]zero-shot inference:  84%|████████▍ | 2745/3257 [00:22<00:03, 170.26it/s]zero-shot inference:  85%|████████▍ | 2765/3257 [00:22<00:02, 170.64it/s]zero-shot inference:  86%|████████▌ | 2785/3257 [00:22<00:02, 170.32it/s]zero-shot inference:  86%|████████▌ | 2803/3257 [00:22<00:03, 117.72it/s]zero-shot inference:  86%|████████▋ | 2817/3257 [00:23<00:05, 83.78it/s] zero-shot inference:  87%|████████▋ | 2829/3257 [00:23<00:06, 61.35it/s]zero-shot inference:  87%|████████▋ | 2838/3257 [00:23<00:07, 57.32it/s]zero-shot inference:  87%|████████▋ | 2846/3257 [00:23<00:07, 52.80it/s]zero-shot inference:  88%|████████▊ | 2853/3257 [00:23<00:08, 47.35it/s]zero-shot inference:  88%|████████▊ | 2859/3257 [00:24<00:08, 49.06it/s]zero-shot inference:  88%|████████▊ | 2865/3257 [00:24<00:10, 37.64it/s]zero-shot inference:  88%|████████▊ | 2870/3257 [00:24<00:09, 39.60it/s]zero-shot inference:  88%|████████▊ | 2875/3257 [00:24<00:09, 41.31it/s]zero-shot inference:  88%|████████▊ | 2880/3257 [00:24<00:08, 42.60it/s]zero-shot inference:  89%|████████▊ | 2885/3257 [00:24<00:11, 31.17it/s]zero-shot inference:  89%|████████▊ | 2889/3257 [00:25<00:11, 32.40it/s]zero-shot inference:  89%|████████▉ | 2897/3257 [00:25<00:10, 34.93it/s]zero-shot inference:  89%|████████▉ | 2901/3257 [00:25<00:09, 35.83it/s]zero-shot inference:  89%|████████▉ | 2905/3257 [00:25<00:09, 36.52it/s]zero-shot inference:  89%|████████▉ | 2909/3257 [00:25<00:09, 37.08it/s]zero-shot inference:  90%|████████▉ | 2917/3257 [00:25<00:10, 32.65it/s]zero-shot inference:  90%|████████▉ | 2925/3257 [00:26<00:09, 35.14it/s]zero-shot inference:  90%|████████▉ | 2929/3257 [00:26<00:09, 36.07it/s]zero-shot inference:  90%|█████████ | 2933/3257 [00:26<00:08, 36.90it/s]zero-shot inference:  90%|█████████ | 2938/3257 [00:26<00:07, 39.97it/s]zero-shot inference:  90%|█████████ | 2943/3257 [00:26<00:07, 42.48it/s]zero-shot inference:  91%|█████████ | 2948/3257 [00:26<00:06, 44.45it/s]zero-shot inference:  91%|█████████ | 2953/3257 [00:26<00:08, 35.46it/s]zero-shot inference:  91%|█████████ | 2957/3257 [00:26<00:09, 30.13it/s]zero-shot inference:  91%|█████████ | 2961/3257 [00:27<00:09, 31.86it/s]zero-shot inference:  91%|█████████ | 2969/3257 [00:27<00:08, 35.31it/s]zero-shot inference:  91%|█████████▏| 2973/3257 [00:27<00:07, 36.31it/s]zero-shot inference:  91%|█████████▏| 2979/3257 [00:27<00:06, 41.85it/s]zero-shot inference:  92%|█████████▏| 2985/3257 [00:27<00:07, 37.11it/s]zero-shot inference:  92%|█████████▏| 2990/3257 [00:27<00:06, 39.42it/s]zero-shot inference:  92%|█████████▏| 2997/3257 [00:27<00:06, 38.18it/s]zero-shot inference:  92%|█████████▏| 3002/3257 [00:28<00:06, 40.76it/s]zero-shot inference:  92%|█████████▏| 3007/3257 [00:28<00:05, 42.95it/s]zero-shot inference:  93%|█████████▎| 3017/3257 [00:28<00:04, 54.59it/s]zero-shot inference:  93%|█████████▎| 3037/3257 [00:28<00:02, 88.09it/s]zero-shot inference:  94%|█████████▎| 3049/3257 [00:28<00:02, 94.47it/s]zero-shot inference:  94%|█████████▍| 3069/3257 [00:28<00:01, 119.06it/s]zero-shot inference:  95%|█████████▍| 3089/3257 [00:28<00:01, 135.78it/s]zero-shot inference:  95%|█████████▌| 3109/3257 [00:28<00:00, 148.65it/s]zero-shot inference:  96%|█████████▌| 3129/3257 [00:28<00:00, 154.83it/s]zero-shot inference:  97%|█████████▋| 3149/3257 [00:29<00:00, 162.66it/s]zero-shot inference:  97%|█████████▋| 3169/3257 [00:29<00:00, 168.29it/s]zero-shot inference:  98%|█████████▊| 3186/3257 [00:29<00:00, 147.17it/s]zero-shot inference:  98%|█████████▊| 3202/3257 [00:29<00:00, 146.30it/s]zero-shot inference:  99%|█████████▉| 3217/3257 [00:29<00:00, 124.55it/s]zero-shot inference:  99%|█████████▉| 3233/3257 [00:29<00:00, 118.96it/s]zero-shot inference: 100%|█████████▉| 3246/3257 [00:29<00:00, 111.68it/s]zero-shot inference: 100%|██████████| 3257/3257 [00:29<00:00, 108.61it/s]
+2026-12-19 09:55:07,467 INFO     [run_self_training_experiment.py:145] Done inferring zero-shot model on 3257 unlabeled elements
+2026-12-19 09:55:07,470 INFO     [run_self_training_experiment.py:174] Done collecting pseudo-labeled elements for self-training iteration 2: Counter({'ENTAILMENT': 128, 'CONTRADICTION': 128})
+2026-12-19 09:55:07,470 INFO     [run_self_training_experiment.py:178] Fine-tuning model 'models/deberta-large-mnli-zero-cls' on 256 pseudo-labeled texts
+loading configuration file models/deberta-large-mnli-zero-cls/config.json
+Model config DebertaConfig {
+  "_name_or_path": "models/deberta-large-mnli-zero-cls",
+  "architectures": [
+    "DebertaForSequenceClassification"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 1024,
+  "id2label": {
+    "0": "CONTRADICTION",
+    "1": "NEUTRAL",
+    "2": "ENTAILMENT"
+  },
+  "initializer_range": 0.02,
+  "intermediate_size": 4096,
+  "label2id": {
+    "CONTRADICTION": 0,
+    "ENTAILMENT": 2,
+    "NEUTRAL": 1
+  },
+  "layer_norm_eps": 1e-07,
+  "max_position_embeddings": 512,
+  "max_relative_positions": -1,
+  "model_type": "deberta",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 24,
+  "pad_token_id": 0,
+  "pooler_dropout": 0,
+  "pooler_hidden_act": "gelu",
+  "pooler_hidden_size": 1024,
+  "pos_att_type": [
+    "c2p",
+    "p2c"
+  ],
+  "position_biased_input": false,
+  "relative_attention": true,
+  "transformers_version": "4.20.0",
+  "type_vocab_size": 0,
+  "vocab_size": 50265
+}
+
+Didn't find file models/deberta-large-mnli-zero-cls/tokenizer.json. We won't load it.
+Didn't find file models/deberta-large-mnli-zero-cls/added_tokens.json. We won't load it.
+Didn't find file models/deberta-large-mnli-zero-cls/special_tokens_map.json. We won't load it.
+loading file models/deberta-large-mnli-zero-cls/vocab.json
+loading file models/deberta-large-mnli-zero-cls/merges.txt
+loading file None
+loading file None
+loading file None
+loading file models/deberta-large-mnli-zero-cls/tokenizer_config.json
+loading configuration file models/deberta-large-mnli-zero-cls/config.json
+Model config DebertaConfig {
+  "_name_or_path": "models/deberta-large-mnli-zero-cls",
+  "architectures": [
+    "DebertaForSequenceClassification"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 1024,
+  "id2label": {
+    "0": "CONTRADICTION",
+    "1": "NEUTRAL",
+    "2": "ENTAILMENT"
+  },
+  "initializer_range": 0.02,
+  "intermediate_size": 4096,
+  "label2id": {
+    "CONTRADICTION": 0,
+    "ENTAILMENT": 2,
+    "NEUTRAL": 1
+  },
+  "layer_norm_eps": 1e-07,
+  "max_position_embeddings": 512,
+  "max_relative_positions": -1,
+  "model_type": "deberta",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 24,
+  "pad_token_id": 0,
+  "pooler_dropout": 0,
+  "pooler_hidden_act": "gelu",
+  "pooler_hidden_size": 1024,
+  "pos_att_type": [
+    "c2p",
+    "p2c"
+  ],
+  "position_biased_input": false,
+  "relative_attention": true,
+  "transformers_version": "4.20.0",
+  "type_vocab_size": 0,
+  "vocab_size": 50265
+}
+
+loading configuration file models/deberta-large-mnli-zero-cls/config.json
+Model config DebertaConfig {
+  "_name_or_path": "models/deberta-large-mnli-zero-cls",
+  "architectures": [
+    "DebertaForSequenceClassification"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 1024,
+  "id2label": {
+    "0": "CONTRADICTION",
+    "1": "NEUTRAL",
+    "2": "ENTAILMENT"
+  },
+  "initializer_range": 0.02,
+  "intermediate_size": 4096,
+  "label2id": {
+    "CONTRADICTION": 0,
+    "ENTAILMENT": 2,
+    "NEUTRAL": 1
+  },
+  "layer_norm_eps": 1e-07,
+  "max_position_embeddings": 512,
+  "max_relative_positions": -1,
+  "model_type": "deberta",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 24,
+  "pad_token_id": 0,
+  "pooler_dropout": 0,
+  "pooler_hidden_act": "gelu",
+  "pooler_hidden_size": 1024,
+  "pos_att_type": [
+    "c2p",
+    "p2c"
+  ],
+  "position_biased_input": false,
+  "relative_attention": true,
+  "transformers_version": "4.20.0",
+  "type_vocab_size": 0,
+  "vocab_size": 50265
+}
+
+loading configuration file models/deberta-large-mnli-zero-cls/config.json
+Model config DebertaConfig {
+  "_name_or_path": "models/deberta-large-mnli-zero-cls",
+  "architectures": [
+    "DebertaForSequenceClassification"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 1024,
+  "id2label": {
+    "0": "CONTRADICTION",
+    "1": "NEUTRAL",
+    "2": "ENTAILMENT"
+  },
+  "initializer_range": 0.02,
+  "intermediate_size": 4096,
+  "label2id": {
+    "CONTRADICTION": 0,
+    "ENTAILMENT": 2,
+    "NEUTRAL": 1
+  },
+  "layer_norm_eps": 1e-07,
+  "max_position_embeddings": 512,
+  "max_relative_positions": -1,
+  "model_type": "deberta",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 24,
+  "pad_token_id": 0,
+  "pooler_dropout": 0,
+  "pooler_hidden_act": "gelu",
+  "pooler_hidden_size": 1024,
+  "pos_att_type": [
+    "c2p",
+    "p2c"
+  ],
+  "position_biased_input": false,
+  "relative_attention": true,
+  "transformers_version": "4.20.0",
+  "type_vocab_size": 0,
+  "vocab_size": 50265
+}
+
+loading weights file models/deberta-large-mnli-zero-cls/pytorch_model.bin
+Some weights of the model checkpoint at models/deberta-large-mnli-zero-cls were not used when initializing DebertaForSequenceClassification: ['config']
+- This IS expected if you are initializing DebertaForSequenceClassification from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing DebertaForSequenceClassification from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+All the weights of DebertaForSequenceClassification were initialized from the model checkpoint at models/deberta-large-mnli-zero-cls.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use DebertaForSequenceClassification for predictions without further training.
+PyTorch: setting up devices
+The default value for the training argument `--report_to` will change in v5 (from all installed integrations to none). In v5, you will need to use `--report_to all` to get the same behavior as now. You should start updating your code and make this info disappear :-).
+/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/.venv/lib/python3.9/site-packages/transformers/optimization.py:306: FutureWarning: This implementation of AdamW is deprecated and will be removed in a future version. Use the PyTorch implementation torch.optim.AdamW instead, or set `no_deprecation_warning=True` to disable this warning
+  warnings.warn(
+***** Running training *****
+  Num examples = 256
+  Num Epochs = 1
+  Instantaneous batch size per device = 16
+  Total train batch size (w. parallel, distributed & accumulation) = 16
+  Gradient Accumulation steps = 1
+  Total optimization steps = 16
+  0%|          | 0/16 [00:00<?, ?it/s]  6%|▋         | 1/16 [00:00<00:07,  1.98it/s] 12%|█▎        | 2/16 [00:01<00:08,  1.62it/s] 19%|█▉        | 3/16 [00:01<00:07,  1.64it/s] 25%|██▌       | 4/16 [00:02<00:07,  1.65it/s] 31%|███▏      | 5/16 [00:02<00:06,  1.66it/s] 38%|███▊      | 6/16 [00:03<00:06,  1.66it/s] 44%|████▍     | 7/16 [00:04<00:05,  1.66it/s] 50%|█████     | 8/16 [00:04<00:04,  1.66it/s] 56%|█████▋    | 9/16 [00:05<00:04,  1.65it/s] 62%|██████▎   | 10/16 [00:05<00:03,  1.83it/s] 69%|██████▉   | 11/16 [00:06<00:02,  2.09it/s] 75%|███████▌  | 12/16 [00:06<00:01,  2.16it/s] 81%|████████▏ | 13/16 [00:07<00:01,  2.13it/s] 88%|████████▊ | 14/16 [00:07<00:00,  2.06it/s] 94%|█████████▍| 15/16 [00:08<00:00,  2.01it/s]100%|██████████| 16/16 [00:08<00:00,  1.97it/s]
+
+Training completed. Do not forget to share your model on huggingface.co/models =)
+
+
+                                               100%|██████████| 16/16 [00:08<00:00,  1.97it/s]100%|██████████| 16/16 [00:08<00:00,  1.85it/s]
+Saving model checkpoint to /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls
+Configuration saved in /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls/config.json
+Model weights saved in /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls/pytorch_model.bin
+tokenizer config file saved in /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls/tokenizer_config.json
+Special tokens file saved in /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls/special_tokens_map.json
+2026-12-19 09:55:26,369 INFO     [run_self_training_experiment.py:184] Done fine-tuning. Model for self-training iteration 2 saved to /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls.
+2026-12-19 09:55:26,370 INFO     [run_self_training_experiment.py:189] iteration 2: evaluating model /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls performance on test set
+Didn't find file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls/added_tokens.json. We won't load it.
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls/vocab.json
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls/merges.txt
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls/tokenizer.json
+loading file None
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls/special_tokens_map.json
+loading file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls/tokenizer_config.json
+loading configuration file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls/config.json
+Model config DebertaConfig {
+  "_name_or_path": "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls",
+  "architectures": [
+    "DebertaForSequenceClassification"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 1024,
+  "id2label": {
+    "0": "CONTRADICTION",
+    "1": "NEUTRAL",
+    "2": "ENTAILMENT"
+  },
+  "initializer_range": 0.02,
+  "intermediate_size": 4096,
+  "label2id": {
+    "CONTRADICTION": 0,
+    "ENTAILMENT": 2,
+    "NEUTRAL": 1
+  },
+  "layer_norm_eps": 1e-07,
+  "max_position_embeddings": 512,
+  "max_relative_positions": -1,
+  "model_type": "deberta",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 24,
+  "pad_token_id": 0,
+  "pooler_dropout": 0,
+  "pooler_hidden_act": "gelu",
+  "pooler_hidden_size": 1024,
+  "pos_att_type": [
+    "c2p",
+    "p2c"
+  ],
+  "position_biased_input": false,
+  "relative_attention": true,
+  "torch_dtype": "float32",
+  "transformers_version": "4.20.0",
+  "type_vocab_size": 0,
+  "vocab_size": 50265
+}
+
+loading configuration file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls/config.json
+Model config DebertaConfig {
+  "_name_or_path": "/Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls",
+  "architectures": [
+    "DebertaForSequenceClassification"
+  ],
+  "attention_probs_dropout_prob": 0.1,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.1,
+  "hidden_size": 1024,
+  "id2label": {
+    "0": "CONTRADICTION",
+    "1": "NEUTRAL",
+    "2": "ENTAILMENT"
+  },
+  "initializer_range": 0.02,
+  "intermediate_size": 4096,
+  "label2id": {
+    "CONTRADICTION": 0,
+    "ENTAILMENT": 2,
+    "NEUTRAL": 1
+  },
+  "layer_norm_eps": 1e-07,
+  "max_position_embeddings": 512,
+  "max_relative_positions": -1,
+  "model_type": "deberta",
+  "num_attention_heads": 16,
+  "num_hidden_layers": 24,
+  "pad_token_id": 0,
+  "pooler_dropout": 0,
+  "pooler_hidden_act": "gelu",
+  "pooler_hidden_size": 1024,
+  "pos_att_type": [
+    "c2p",
+    "p2c"
+  ],
+  "position_biased_input": false,
+  "relative_attention": true,
+  "torch_dtype": "float32",
+  "transformers_version": "4.20.0",
+  "type_vocab_size": 0,
+  "vocab_size": 50265
+}
+
+loading weights file /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls/pytorch_model.bin
+All model checkpoint weights were used when initializing DebertaForSequenceClassification.
+
+All the weights of DebertaForSequenceClassification were initialized from the model checkpoint at /Data/quanphm/HanhNTM/NLP/zero-shot-classification-boost-with-self-training/output/models/2fd821dc-05c7-42a2-bdf9-d89220642cd5_fine_tuned_models_deberta-large-mnli-zero-cls.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use DebertaForSequenceClassification for predictions without further training.
+{'train_runtime': 8.6421, 'train_samples_per_second': 29.622, 'train_steps_per_second': 1.851, 'train_loss': 0.20788484811782837, 'epoch': 1.0}
+zero-shot inference:   0%|          | 0/1421 [00:00<?, ?it/s]zero-shot inference:   0%|          | 5/1421 [00:00<00:29, 48.18it/s]zero-shot inference:   1%|          | 17/1421 [00:00<00:18, 77.05it/s]zero-shot inference:   2%|▏         | 29/1421 [00:00<00:16, 82.64it/s]zero-shot inference:   3%|▎         | 41/1421 [00:00<00:15, 87.37it/s]zero-shot inference:   4%|▎         | 53/1421 [00:00<00:14, 92.05it/s]zero-shot inference:   5%|▍         | 65/1421 [00:00<00:14, 94.12it/s]zero-shot inference:   5%|▌         | 77/1421 [00:00<00:14, 91.52it/s]zero-shot inference:   6%|▋         | 89/1421 [00:01<00:14, 91.58it/s]zero-shot inference:   7%|▋         | 101/1421 [00:01<00:13, 94.53it/s]zero-shot inference:   8%|▊         | 113/1421 [00:01<00:13, 96.50it/s]zero-shot inference:   9%|▉         | 125/1421 [00:01<00:13, 97.81it/s]zero-shot inference:  10%|▉         | 137/1421 [00:01<00:13, 97.76it/s]zero-shot inference:  10%|█         | 149/1421 [00:01<00:12, 99.22it/s]zero-shot inference:  11%|█▏        | 161/1421 [00:01<00:12, 99.31it/s]zero-shot inference:  12%|█▏        | 173/1421 [00:01<00:12, 99.16it/s]zero-shot inference:  13%|█▎        | 185/1421 [00:01<00:12, 99.63it/s]zero-shot inference:  14%|█▍        | 197/1421 [00:02<00:12, 101.16it/s]zero-shot inference:  15%|█▍        | 209/1421 [00:02<00:12, 96.99it/s] zero-shot inference:  16%|█▌        | 221/1421 [00:02<00:12, 99.87it/s]zero-shot inference:  16%|█▋        | 233/1421 [00:02<00:11, 100.76it/s]zero-shot inference:  17%|█▋        | 245/1421 [00:02<00:11, 99.44it/s] zero-shot inference:  18%|█▊        | 257/1421 [00:02<00:11, 101.44it/s]zero-shot inference:  19%|█▉        | 269/1421 [00:02<00:11, 103.75it/s]zero-shot inference:  20%|█▉        | 281/1421 [00:02<00:11, 102.73it/s]zero-shot inference:  21%|██        | 293/1421 [00:03<00:11, 98.82it/s] zero-shot inference:  21%|██▏       | 305/1421 [00:03<00:11, 100.49it/s]zero-shot inference:  22%|██▏       | 317/1421 [00:03<00:11, 97.51it/s] zero-shot inference:  23%|██▎       | 329/1421 [00:03<00:11, 98.38it/s]zero-shot inference:  24%|██▍       | 341/1421 [00:03<00:10, 102.76it/s]zero-shot inference:  25%|██▍       | 353/1421 [00:03<00:10, 101.51it/s]zero-shot inference:  26%|██▌       | 365/1421 [00:03<00:10, 104.44it/s]zero-shot inference:  27%|██▋       | 377/1421 [00:03<00:09, 104.43it/s]zero-shot inference:  28%|██▊       | 397/1421 [00:03<00:08, 124.66it/s]zero-shot inference:  29%|██▉       | 413/1421 [00:04<00:07, 132.64it/s]zero-shot inference:  30%|███       | 433/1421 [00:04<00:06, 147.00it/s]zero-shot inference:  32%|███▏      | 453/1421 [00:04<00:06, 154.27it/s]zero-shot inference:  33%|███▎      | 473/1421 [00:04<00:06, 157.95it/s]zero-shot inference:  35%|███▍      | 493/1421 [00:04<00:05, 160.88it/s]zero-shot inference:  36%|███▌      | 513/1421 [00:04<00:05, 169.27it/s]zero-shot inference:  38%|███▊      | 533/1421 [00:04<00:05, 168.87it/s]zero-shot inference:  39%|███▉      | 553/1421 [00:04<00:05, 168.22it/s]zero-shot inference:  40%|████      | 573/1421 [00:05<00:04, 169.98it/s]zero-shot inference:  42%|████▏     | 591/1421 [00:05<00:07, 116.33it/s]zero-shot inference:  43%|████▎     | 605/1421 [00:05<00:10, 74.41it/s] zero-shot inference:  43%|████▎     | 616/1421 [00:05<00:11, 69.70it/s]zero-shot inference:  44%|████▍     | 626/1421 [00:06<00:14, 55.40it/s]zero-shot inference:  45%|████▍     | 634/1421 [00:06<00:17, 46.20it/s]zero-shot inference:  45%|████▌     | 641/1421 [00:06<00:17, 43.77it/s]zero-shot inference:  46%|████▌     | 647/1421 [00:06<00:16, 45.70it/s]zero-shot inference:  46%|████▌     | 653/1421 [00:06<00:18, 40.99it/s]zero-shot inference:  47%|████▋     | 661/1421 [00:07<00:18, 40.79it/s]zero-shot inference:  47%|████▋     | 669/1421 [00:07<00:18, 40.55it/s]zero-shot inference:  48%|████▊     | 677/1421 [00:07<00:18, 40.79it/s]zero-shot inference:  48%|████▊     | 682/1421 [00:07<00:17, 41.90it/s]zero-shot inference:  48%|████▊     | 687/1421 [00:07<00:16, 43.47it/s]zero-shot inference:  49%|████▉     | 693/1421 [00:07<00:19, 38.26it/s]zero-shot inference:  49%|████▉     | 698/1421 [00:08<00:17, 40.31it/s]zero-shot inference:  49%|████▉     | 703/1421 [00:08<00:20, 35.75it/s]zero-shot inference:  50%|████▉     | 707/1421 [00:08<00:19, 36.22it/s]zero-shot inference:  50%|█████     | 713/1421 [00:08<00:20, 34.26it/s]zero-shot inference:  51%|█████     | 718/1421 [00:08<00:18, 37.61it/s]zero-shot inference:  51%|█████     | 723/1421 [00:08<00:17, 40.49it/s]zero-shot inference:  51%|█████     | 728/1421 [00:08<00:16, 42.17it/s]zero-shot inference:  52%|█████▏    | 733/1421 [00:09<00:19, 35.46it/s]zero-shot inference:  52%|█████▏    | 737/1421 [00:09<00:19, 35.93it/s]zero-shot inference:  52%|█████▏    | 741/1421 [00:09<00:18, 36.23it/s]zero-shot inference:  52%|█████▏    | 745/1421 [00:09<00:22, 30.66it/s]zero-shot inference:  53%|█████▎    | 749/1421 [00:09<00:20, 32.80it/s]zero-shot inference:  53%|█████▎    | 753/1421 [00:09<00:19, 34.01it/s]zero-shot inference:  53%|█████▎    | 757/1421 [00:09<00:18, 35.52it/s]zero-shot inference:  54%|█████▍    | 765/1421 [00:09<00:17, 38.01it/s]zero-shot inference:  54%|█████▍    | 769/1421 [00:10<00:17, 37.92it/s]zero-shot inference:  55%|█████▍    | 777/1421 [00:10<00:16, 39.25it/s]zero-shot inference:  56%|█████▌    | 797/1421 [00:10<00:08, 71.98it/s]zero-shot inference:  57%|█████▋    | 813/1421 [00:10<00:06, 92.41it/s]zero-shot inference:  59%|█████▊    | 833/1421 [00:10<00:05, 114.22it/s]zero-shot inference:  60%|██████    | 853/1421 [00:10<00:04, 130.23it/s]zero-shot inference:  61%|██████    | 869/1421 [00:10<00:04, 137.69it/s]zero-shot inference:  62%|██████▏   | 885/1421 [00:10<00:03, 140.26it/s]zero-shot inference:  63%|██████▎   | 900/1421 [00:11<00:03, 135.10it/s]zero-shot inference:  64%|██████▍   | 914/1421 [00:11<00:04, 115.70it/s]zero-shot inference:  65%|██████▌   | 927/1421 [00:11<00:04, 112.79it/s]zero-shot inference:  66%|██████▌   | 939/1421 [00:11<00:04, 109.62it/s]zero-shot inference:  67%|██████▋   | 951/1421 [00:11<00:04, 108.61it/s]zero-shot inference:  68%|██████▊   | 963/1421 [00:11<00:04, 102.04it/s]zero-shot inference:  69%|██████▊   | 974/1421 [00:11<00:04, 101.53it/s]zero-shot inference:  69%|██████▉   | 985/1421 [00:11<00:04, 98.36it/s] zero-shot inference:  70%|███████   | 997/1421 [00:12<00:04, 98.38it/s]zero-shot inference:  71%|███████   | 1009/1421 [00:12<00:04, 93.28it/s]zero-shot inference:  72%|███████▏  | 1021/1421 [00:12<00:04, 94.06it/s]zero-shot inference:  73%|███████▎  | 1033/1421 [00:12<00:04, 95.82it/s]zero-shot inference:  74%|███████▎  | 1045/1421 [00:12<00:03, 96.55it/s]zero-shot inference:  74%|███████▍  | 1057/1421 [00:12<00:03, 99.75it/s]zero-shot inference:  75%|███████▌  | 1069/1421 [00:12<00:03, 98.95it/s]zero-shot inference:  76%|███████▌  | 1081/1421 [00:12<00:03, 97.66it/s]zero-shot inference:  77%|███████▋  | 1093/1421 [00:13<00:03, 99.78it/s]zero-shot inference:  78%|███████▊  | 1105/1421 [00:13<00:03, 96.94it/s]zero-shot inference:  79%|███████▊  | 1117/1421 [00:13<00:03, 94.95it/s]zero-shot inference:  79%|███████▉  | 1129/1421 [00:13<00:03, 96.04it/s]zero-shot inference:  80%|████████  | 1141/1421 [00:13<00:02, 100.51it/s]zero-shot inference:  81%|████████  | 1153/1421 [00:13<00:02, 98.82it/s] zero-shot inference:  82%|████████▏ | 1165/1421 [00:13<00:02, 102.96it/s]zero-shot inference:  83%|████████▎ | 1177/1421 [00:13<00:02, 102.32it/s]zero-shot inference:  84%|████████▎ | 1189/1421 [00:14<00:02, 103.04it/s]zero-shot inference:  85%|████████▍ | 1201/1421 [00:14<00:02, 100.77it/s]zero-shot inference:  85%|████████▌ | 1213/1421 [00:14<00:02, 102.40it/s]zero-shot inference:  86%|████████▌ | 1225/1421 [00:14<00:01, 101.53it/s]zero-shot inference:  87%|████████▋ | 1237/1421 [00:14<00:01, 100.57it/s]zero-shot inference:  88%|████████▊ | 1249/1421 [00:14<00:01, 97.42it/s] zero-shot inference:  89%|████████▊ | 1261/1421 [00:14<00:01, 95.97it/s]zero-shot inference:  90%|████████▉ | 1273/1421 [00:14<00:01, 99.34it/s]zero-shot inference:  90%|█████████ | 1285/1421 [00:14<00:01, 99.34it/s]zero-shot inference:  91%|█████████▏| 1297/1421 [00:15<00:01, 97.59it/s]zero-shot inference:  92%|█████████▏| 1309/1421 [00:15<00:01, 96.97it/s]zero-shot inference:  93%|█████████▎| 1321/1421 [00:15<00:01, 98.56it/s]zero-shot inference:  94%|█████████▍| 1333/1421 [00:15<00:00, 96.31it/s]zero-shot inference:  95%|█████████▍| 1345/1421 [00:15<00:00, 95.61it/s]zero-shot inference:  95%|█████████▌| 1357/1421 [00:15<00:00, 95.53it/s]zero-shot inference:  96%|█████████▋| 1369/1421 [00:15<00:00, 99.15it/s]zero-shot inference:  97%|█████████▋| 1381/1421 [00:15<00:00, 99.56it/s]zero-shot inference:  98%|█████████▊| 1393/1421 [00:16<00:00, 99.47it/s]zero-shot inference:  99%|█████████▉| 1405/1421 [00:16<00:00, 98.15it/s]zero-shot inference: 100%|█████████▉| 1417/1421 [00:16<00:00, 99.07it/s]zero-shot inference: 100%|██████████| 1421/1421 [00:16<00:00, 86.79it/s]
+2026-12-19 09:55:49,329 INFO     [evaluate.py:64] {'iteration': 2, 'setting_name': 'new_data_tweet_emotion_models/deberta-large-mnli-zero-cls_2_10000_0.01_take_random_2e-05_16_256_iter_2', 'self_training_set_size': 256, 'experiment_name': 'new_data', 'dataset_name': 'tweet_emotion', 'base_model': 'models/deberta-large-mnli-zero-cls', 'num_iterations': 2, 'dataset_subset_size': 10000, 'sample_ratio': 0.01, 'negative_sampling_strategy': 'take_random', 'learning_rate': 2e-05, 'train_batch_size': 16, 'infer_batch_size': 16, 'max_length': 256, 'seed': 0, 'delete_models': False, 'accuracy': 0.6819141449683321, 'evaluation_size': 1421, "'anger' precision": 0.8963855421686747, "'anger' recall": 0.6666666666666666, "'anger' f1": 0.7646454265159301, "'joy' precision": 0.8385826771653543, "'joy' recall": 0.5949720670391061, "'joy' f1": 0.696078431372549, "'optimism' precision": 0.2845303867403315, "'optimism' recall": 0.8373983739837398, "'optimism' f1": 0.4247422680412371, "'sadness' precision": 0.7205128205128205, "'sadness' recall": 0.7356020942408377, "'sadness' f1": 0.727979274611399, 'macro avg precision': 0.6850028566467953, 'macro avg recall': 0.7086598004825875, 'macro avg f1': 0.6533613501352789, 'weighted avg precision': 0.7815825939199688, 'weighted avg recall': 0.6819141449683321, 'weighted avg f1': 0.7080926166769093}
